@@ -46,3 +46,5 @@ category: 知識庫
 - [[chase-ihg-cards-revamp-2026-10]] — IHG 聯名卡
 - [[marriott-bonvoy-dynamic-pricing-category-2026-09]] — 萬豪動態定價
 - [[ana-ihg-partnership-status-match-2027]] — ANA × IHG 2027：送 5 晚房晚算 Milestone，台灣洲際越來越多更好用
+
+- [[hualien-travel-spots]] — 花蓮景點／咖啡廳收藏（浪慢咖啡）
