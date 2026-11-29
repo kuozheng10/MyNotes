@@ -61,3 +61,4 @@ Seats.aero 推出的 Chrome 擴充功能，把 Seats.aero 的里程票資料庫�
 ## 相關筆記
 
 - [[roame-eva-mile-ticket-tool-2026-08]] — 專攻長榮官網一次查一年票況的互補工具
+- [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini Tasks 每週自動查機票＋會籍積分每點成本

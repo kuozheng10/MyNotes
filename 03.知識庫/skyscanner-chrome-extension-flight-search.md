@@ -37,3 +37,6 @@ created: 2026-06-19
 - [[alaska-mileageplan-starlux-redemption]]
 - [[eva-air-mile-redemption-guide-2026]]
 - [[travel-hacks-trip-agoda-jcb-lounge]]
+
+## 相關筆記
+- [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini Tasks 每週自動查機票＋會籍積分每點成本

@@ -68,3 +68,4 @@ category: 科技工具
 ## 相關筆記
 - [[gemini-subscription-colab-compute-self-host-ai-2026-10]] — Gemini 訂閱附帶 Colab 算力
 - [[gpt-claude-gemini-20usd-comparison-2026-08]] — GPT／Claude／Gemini 20 美元方案比較
+- [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini Tasks 每週自動查機票＋會籍積分每點成本
