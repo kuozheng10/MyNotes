@@ -60,6 +60,7 @@ category: 科技工具
 
 ## 派哥註記
 - **2026-11-22 查證：派哥兩個 Google 帳號都沒在付費**（kuo.zheng 的 Google One 100GB 2026/1/19 已結束；kuochengchen03 沒訂閱）→ 舊用戶優惠跟切換流程都用不到，等 11/27 新用戶價
+- **2026-12-01 更正：kuo.zheng 帳號 Gemini App 顯示「Pro」，管理訂閱也是 PRO**（11/22 信箱查不到收據，可能是透過 App Store 或其他管道訂的；扣款時間跟價格待確認）
 - 派哥目前 Gemini 是走 **API key**（gemini wrapper），不是訂閱；要不要訂主要看需不需要 **5 TB 雲端＋家庭共用**、Deep Research
 - 如果已經有 Google One 付費方案：11/26 前去訂閱頁看帳號有沒有跳折扣
 - 沒有付費方案：等 11/27 新用戶優惠

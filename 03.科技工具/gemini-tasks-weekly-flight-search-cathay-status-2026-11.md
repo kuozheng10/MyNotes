@@ -35,7 +35,7 @@ category: 科技工具
 
 ## 派哥可以怎麼用
 - 同一招可以改成派哥自己的需求，例如：「每週一查台北出發、2027/5 日本 3 人長榮商務艙／經濟艙票價」或「松山⇄羽田四段外站票價」，寄到 Gmail
-- 派哥現在**沒有 Gemini 付費訂閱**（Gemini 是走 API key），要用這功能得先訂 AI Pro → 見 [[google-ai-pro-black-friday-annual-3250-2026-11]]
+- **派哥 kuo.zheng 帳號有 Google AI Pro**（2026-12-01 App 截圖確認），任務模式可以直接用；自動化腳本那邊的 Gemini 仍是走 API key，兩者分開
 - 里程票（不是現金票）還是要用 seats.aero／Roame 這類工具，Google Flights 只查得到現金票
 
 ## 相關筆記

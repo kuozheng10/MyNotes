@@ -128,7 +128,7 @@ related: chatgpt-work-launch-2026-07
 - 前提一樣是要有 **Google AI Pro**（作者是黑五半價買的，見 [[google-ai-pro-black-friday-annual-3250-2026-11]]）
 
 **派哥註記**
-- 派哥目前沒有 Gemini 付費訂閱，要用這招得先訂 AI Pro
+- **派哥 kuo.zheng 帳號有 Google AI Pro**（2026-12-01 App 截圖確認），可以直接用任務模式試
 - 遠端電腦是 Google 的機器，在上面填的 Gmail／驗證碼都會經過它；建議用一個**專門註冊用的 Google 帳號**，不要用主帳號
 - 非官方做法，Meta 隨時可能擋
 
