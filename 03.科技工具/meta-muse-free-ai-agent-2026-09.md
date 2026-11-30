@@ -111,7 +111,29 @@ related: chatgpt-work-launch-2026-07
 - 這個模式（依卡片清單自動算退額截止日+漸進式提醒頻率+用掉就消音+分辨日曆年vs持卡週年）本質上就是派哥現有的Notion Todo提醒系統少的那一塊——現在的系統只做**信用卡繳款**跟**回饋點數到期**兩種提醒(`upsert_cc_payment`/`upsert_points_expiry`)，還沒有「退額補助(credit)」這個第三類提醒
 - 已存的[[us-credit-card-credits-checklist-2026-09]]是靜態表格(手動查、手動記)，如果比照這篇的邏輯做成自動化，等於把那張表格變成可執行的提醒系統——這是可行的擴充方向，但**要不要做、值不值得投入，要先問派哥**（照CLAUDE.md「改動前先問Spec」，不會自己直接動手），如果派哥想做，下次可以另外討論：卡片退額清單哪裡維護、頻率規則怎麼設、要不要用Notion Todo同一套資料庫多加一個「類型」
 
+## 2026-12-01補：用 Gemini「任務」遠端電腦跨區註冊 Muse（3–5 分鐘）
+
+> 來源：[Generative AI 技術交流中心 FB 社團](https://www.facebook.com/share/p/1FR4mJRuod/?mibextid=wwXIfr)（2026-11-30）
+> 白話：跟上面 9/25 的 Spark 偏方同一招，現在叫「任務」模式。Gemini 內建一台遠端電腦，讓它幫你開 Muse 的註冊頁，不用 VPN、不用租國外主機。作者說 3–5 分鐘搞定。
+
+**步驟**
+1. Gemini 開「**任務**」模式，允許遠端電腦連網
+2. 叫 Gemini 打開 `muse.ai/join`
+3. 填 Gmail、完成信箱驗證
+4. **自己接手遠端畫面**，做完年齡驗證跟服務條款
+5. 登入 Muse →「設定 → 一般 → 兌換邀請代碼」
+
+- 註冊後 **48 小時內**兌換邀請碼，雙方各拿 **10 億 Muse 權杖**（作者貼了自己的推薦碼，這裡不記）
+- 作者實玩覺得功能比預期完整，考慮退掉 Grok 訂閱
+- 前提一樣是要有 **Google AI Pro**（作者是黑五半價買的，見 [[google-ai-pro-black-friday-annual-3250-2026-11]]）
+
+**派哥註記**
+- 派哥目前沒有 Gemini 付費訂閱，要用這招得先訂 AI Pro
+- 遠端電腦是 Google 的機器，在上面填的 Gmail／驗證碼都會經過它；建議用一個**專門註冊用的 Google 帳號**，不要用主帳號
+- 非官方做法，Meta 隨時可能擋
+
 ## 相關筆記
 
 - [[chatgpt-work-launch-2026-07]] — 同系列的ChatGPT Work分析，逐項對照Claude對應功能
 - [[us-credit-card-credits-checklist-2026-09]] — 派哥現有的信用卡退額靜態總表，這篇Muse技巧如果要落地，會是把這張表變成自動提醒系統的參考做法
+- [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini 任務模式另一個用法：每週自動查機票

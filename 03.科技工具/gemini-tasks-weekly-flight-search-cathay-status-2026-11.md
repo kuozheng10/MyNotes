@@ -44,3 +44,4 @@ category: 科技工具
 - [[seats-aero-chrome-extension-2026-07]] — 里程票查詢
 - [[roame-eva-mile-ticket-tool-2026-08]] — 長榮里程票工具
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]] — 國泰 CUBE 小樹點換亞萬
+- [[meta-muse-free-ai-agent-2026-09]] — 任務模式另一個用法：跨區註冊 Meta Muse
