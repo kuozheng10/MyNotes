@@ -97,3 +97,4 @@ category: 知識庫
 - [[00631l-crash-pledge-add-strategy-2026-11]] — 質押加碼（有質押 → 2% 要用初始資產算）
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 退休預留現金
 - [[us-civil-servant-qqq-ytd-flat-index-dca-mindset-2026-11]] — 美國公務員：大跌先穩情緒，指數照買不加槓桿
+- [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜

@@ -43,3 +43,4 @@ category: 知識庫
 - [[aliang-three-swords-leveraged-etf-strategy]] — 阿良股災加碼 SOP
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 4% 法則台股回測：碰到高點可能很久才回來
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 留現金＋全球 ETF
+- [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜

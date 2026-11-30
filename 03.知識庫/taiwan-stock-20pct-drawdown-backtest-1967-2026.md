@@ -57,3 +57,4 @@ category: 知識庫
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 4% 法則台股回測：退休碰高點最危險
 
 - [[us-civil-servant-qqq-ytd-flat-index-dca-mindset-2026-11]] — 美國公務員：QQQ 跌回年初，指數定期定額照買、不開槓桿
+- [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜
