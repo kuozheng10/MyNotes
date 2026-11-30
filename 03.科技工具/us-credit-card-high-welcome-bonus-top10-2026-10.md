@@ -98,6 +98,19 @@ created: 2026-10-19
 
 ---
 
+## 2026-12-01 更新：Trip+ 再推一次，兩張開卡禮變了
+
+> 來源：[Trip+ FB](https://m.facebook.com/story.php?story_fbid=pfbid0bbdfufh9QaGeZ64kUim7CXvjTkuz8onX1hKSpotecbqQkPEF4K6ps1P1uiHA1sWLl&id=100068628994126) → 同一篇部落格文章（持續更新版）
+
+| # | 卡片 | 10/19 版 | **12/01 版** |
+|---|---|---|---|
+| 8 | Capital One Venture X Business | 3 個月刷 $30,000 → 150,000 | 3 個月刷 **$120,000** → **300,000 點＋$1,000 Capital One Business Travel 退額** |
+| 10 | BofA Atmos Rewards Summit | 3 個月刷 $3,000 → 70,000＋同行者券 | 3 個月刷 **$4,000** → **80,000 點**＋25,000 哩全球同行者兌換券 |
+
+- 其他 8 張（CSR／CSR Business／Amex 白金兩張／Hilton Aspire／Hilton Business／Citi Strata Elite／Venture Business）**開卡禮跟年費都沒變**
+- Hilton Aspire 20 萬、Hilton Business 15 萬＋住宿券一樣是 **2027/1/13 截止**
+- 白話：Venture X Business 點數翻倍但門檻變 4 倍（$12 萬），一般人不可能；Atmos Summit 多 1 萬點、門檻多 $1,000，**還是 10 張裡最好達成的**
+
 ## 跟派哥的關係
 
 - 派哥用 **ITIN** 辦過 Amex Bonvoy Brilliant，Amex 這條路是通的
