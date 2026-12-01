@@ -55,3 +55,6 @@ Angular前端 + .NET後端 + 功能完整的MVC後台管理系統：
 **結論**：這是「用AI輔助的靜態網站」這個已經成熟的模式（JAMstack的AI強化版），套用在對的網站類型上完全可行且划算。不建議當成「以後每個網站都該這樣做」的通則，要先問「這個網站的內容變動誰在改、多常改」再決定。
 
 跟派哥自己現有的 investment-dashboard / my-wallet-trip / insurance-tracker 比較：這些都是有真實資料流(SQLite/Notion同步)、需要動態更新的儀表板，不屬於這篇文章講的「低頻率靜態內容」範疇，不適合直接套用這個模式砍掉後端——這篇筆記比較像是「未來如果要做一個純資訊展示型網站（例如個人簡歷頁、活動介紹頁）」時可以直接參考的架構選項。
+
+## 相關筆記
+- [[replica-skill-clone-any-app-2026-12]] — Replica Skill：用 11 個 Claude Skill 拆解＋重做任何 App

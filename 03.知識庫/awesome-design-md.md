@@ -56,3 +56,4 @@ source: Telegram 分享
 - [[ui-ux-pro-max-skill]] — 設計系統 Skill（自動生成設計決策）
 - [[impeccable-design-skill]] — 消除 AI 設計味
 - [[web-design-guidelines-skill]] — Vercel Labs 合規審查
+- [[replica-skill-clone-any-app-2026-12]] — Replica：11 個 Skill 複製 App，含 replica-design 重建設計系統
