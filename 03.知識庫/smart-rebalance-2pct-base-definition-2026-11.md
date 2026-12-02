@@ -98,3 +98,4 @@ category: 知識庫
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 退休預留現金
 - [[us-civil-servant-qqq-ytd-flat-index-dca-mindset-2026-11]] — 美國公務員：大跌先穩情緒，指數照買不加槓桿
 - [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜
+- [[aliang-three-swords-leveraged-etf-strategy]] — 2026-12-01 阿良：正二腰斬逢低加碼，反彈到 88.55 就回本（續跌時加碼者傷更重，跟本篇方案比較是同一件事兩面）
