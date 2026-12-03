@@ -106,3 +106,4 @@ AI 現在的程度像「很厲害的研究生」：讀得快、記得多、真�
 ## 相關筆記
 - [[claude-code-setup-plugin-2026-06]] — 官方外掛可分析工作流、建議 hooks/skills/permissions，跟本篇「該把哪些規則升級到哪一層」是同一件事的操作入口
 - [[ai-testing-agile-quality]] — 「失敗要講出來、不能安靜跳過」「oracle problem」跟本篇第五段是同一套判斷力的技術版
+- [[claude-code-wifi-diagnosis-2026-12]] — 叫 Claude Code 檢查 Wi-Fi：只做唯讀診斷，別給路由器密碼讓它改設定
