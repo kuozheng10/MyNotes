@@ -59,3 +59,4 @@ source: "[Threads @yourstockbuddy 存股的陪跑者](https://www.threads.com/@y
 - [[00406a-covered-call-monthly-dividend-tradeoff-2026-10]]：月配息 ETF 的代價，配息 ≠ 報酬
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]]：退休現金流 vs 資產累積怎麼配
 - [[taiwan-leverage-etf-73-allocation-strategy]]：正二 + 債券的資產累積策略
+- [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：每月現金流組合 00406A+00929+00934（批評 0056+00878+00919 重疊太高）
