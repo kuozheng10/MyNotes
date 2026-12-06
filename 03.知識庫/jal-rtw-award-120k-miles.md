@@ -73,3 +73,4 @@ source: telegram/手打
 - [[tripplus-ryan-premium-cc-1year-review-amex-csr-citi]] — 信用卡哩程策略
 - [[us-credit-card-points-transfer-time-airlines]] — 積點轉哩程時機
 - [[eva-air-mile-redemption-guide-2026]] — 長榮/星盟環球票325,000哩詳細規則對照（同一張表裡的比較對象）
+- [[award-ticket-planner-yuncheng-oneworld-2026-12]] — 雲程 54 計劃哩程票規劃中心＋阿憲的寰宇一家環球票規劃器（2026-12-06 補）

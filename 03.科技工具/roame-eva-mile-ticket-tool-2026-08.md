@@ -64,3 +64,4 @@ https://roame.travel?referral=CLUx4fPrnQNmIcsT4a3ZSmix23a2
 
 - [[seats-aero-chrome-extension-2026-07]] — Google Flights 內建哩程票比價擴充功能
 - [[eva-air-mile-redemption-guide-2026]] — 長榮哩程兌換攻略（03.知識庫/）
+- [[award-ticket-planner-yuncheng-oneworld-2026-12]] — 雲程 54 計劃哩程票規劃中心＋阿憲的寰宇一家環球票規劃器（2026-12-06 補）
