@@ -43,3 +43,5 @@ Anthropic 官方推出的 Claude Code 外掛，協助個人化設定工作流程
 → [[codex-plugins-openai]] — Codex 外掛對比
 → [[ai-agent-onboarding-hooks-permissions-claudemd-2026-07]] — hooks/permissions/CLAUDE.md 強度分級，跑這個外掛的 hooks 建議時可對照這篇的三層心法一起判斷
 → [[eli5-plugin-marketplace-2026-08]] — 官方 plugin community marketplace 成形，`claude plugin marketplace` 逛社群 skill
+
+- [[airi-25-claude-code-plugins-top5-2026-12]] — 「25 個 Claude Code 外掛」前 5 名（含 Google Elephant-Goldfish、Unslop、Agent Reach）

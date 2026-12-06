@@ -47,3 +47,5 @@ Ponytail 在 AI agent 運行時提醒它：**不寫程式碼是最容易維護�
 
 - [[agentic-sop-to-work]] — Claude Code 任務品質管控
 - [[ai-engineering-evolution]] — AI 工程演進，過度設計是常見陷阱
+
+- [[airi-25-claude-code-plugins-top5-2026-12]] — 「25 個 Claude Code 外掛」前 5 名（含 Google Elephant-Goldfish、Unslop、Agent Reach）
