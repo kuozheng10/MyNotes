@@ -54,3 +54,5 @@ date: 2026-07-19
 ---
 
 **來源**：Anthropic《The Founder's Playbook: Building an AI-Native Startup》｜2026-05-14 · 羅達 Rhoda 導讀
+
+- [[snag-app-solo-founder-30k-mrr-playbook-2026-12]] — 大學生做 Snag App 月收 3 萬美元：抄已在賺的＋Claude Code 4 小時寫完＋素人影片測廣告＋LTV 算預算

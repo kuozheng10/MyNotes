@@ -56,3 +56,5 @@ category: 科技工具
 - [[static-site-ai-rebuild-2026-07]] — 用 AI 把舊網站重建成靜態站
 - [[eli5-plugin-marketplace-2026-08]] — Claude Code plugin marketplace 怎麼裝
 - [[anthropic-skill-three-layers-2026-06]] — Skill 三層結構
+
+- [[snag-app-solo-founder-30k-mrr-playbook-2026-12]] — 大學生做 Snag App 月收 3 萬美元：抄已在賺的＋Claude Code 4 小時寫完＋素人影片測廣告＋LTV 算預算
