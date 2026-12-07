@@ -91,3 +91,4 @@ category: 知識庫
 ## 相關筆記
 - [[japan-receipt-tracker]] — 日本旅遊收據記帳
 - [[outer-station-multi-segment-ticket-strategy-2026-09]] — 外站票／多段票（有名古屋航點）
+- [[japan-tax-refund-new-system-4-platforms-2026-12]] — 日本退稅新制 4 大平台速查（領現金、退卡手續費）
