@@ -63,3 +63,4 @@ source: "[Threads @yourstockbuddy 存股的陪跑者](https://www.threads.com/@y
 - [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：每月現金流組合 00406A+00929+00934（批評 0056+00878+00919 重疊太高）
 - [[taiwan-100b-etf-ytd-return-ranking-2026-12]]：2026 千億級 ETF 年至今報酬排名（00918 52%、00878 54%、0050 51%）
 - [[etf-dividend-income-tax-54c-combined-vs-separate-2026-12]]：ETF 股息所得稅只看 54C（鐵蛋 94.9 萬只有 16.3 萬算股利），合併 vs 28% 分開計稅
+- [[00919-defensive-drawdown-dividend-2026-12]]：股海老牛：這波 0050 跌 20%、00919 只跌 9.7%（金融股過半），季配 1.25 元
