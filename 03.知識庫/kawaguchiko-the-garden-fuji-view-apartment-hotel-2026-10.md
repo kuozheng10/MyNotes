@@ -36,3 +36,4 @@ category: 知識庫
 
 - [[okinawa-kokusai-dori-hotel-hinode-resort-2026-09]] — 同一位作者推薦的沖繩國際通飯店
 - [[hotel-membership-matching-guide-2026-05]] — 酒店會籍對應指南
+- [[kawaguchiko-rakuyu-lakeview-onsen-hotel-2026-12]] — 同作者推的河口湖湖景溫泉飯店 Rakuyu（纜車站旁、限 13 歲以上）
