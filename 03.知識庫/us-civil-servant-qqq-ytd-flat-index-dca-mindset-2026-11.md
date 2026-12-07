@@ -44,3 +44,4 @@ category: 知識庫
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 4% 法則台股回測：碰到高點可能很久才回來
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 留現金＋全球 ETF
 - [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜
+- [[qingliujun-30yr-dca-taiwan-global-backtest-2026-12]] — 清流君：每月1萬台股＋全球各半30年回測，前12年虧32萬、九成收益在最後10年
