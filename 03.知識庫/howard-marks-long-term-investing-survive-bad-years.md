@@ -77,3 +77,4 @@ source: 霍華·馬克斯 1990 年橡樹資本股東信
 
 - [[aliang-three-swords-leveraged-etf-strategy]] — 三刀流配置中「現金 33%」正是來自相同邏輯：熊市保留再平衡能力
 - [[aschenbrenner-ai-infra-second-wave]] — 不同資產類別的高集中度押注思維
+- [[buffett-value-screen-ruentex-berkshire-parallel-2026-12]] — 巴菲特四項指標篩台股＋潤泰 vs 波克夏：看經營者怎麼用錢
