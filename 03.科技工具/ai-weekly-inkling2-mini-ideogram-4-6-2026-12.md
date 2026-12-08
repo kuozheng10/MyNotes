@@ -31,7 +31,7 @@ source: "[FB Reel TMR 行銷資料科學](https://www.facebook.com/reel/22324471
 
 ## 對派哥的意義
 
-- 想在 Mac 本機跑寫程式模型（不花 API 額度、資料不出電腦）可以列入觀察，跟 [[apple-mlx-local-agent-2026-06]] 的本地 Agent 思路一樣；先確認你的 Mac 記憶體有沒有 32 GB
+- 想在 Mac 本機跑寫程式模型（不花 API 額度、資料不出電腦）可以列入觀察，跟 [[apple-mlx-local-agent-2026-06]] 的本地 Agent 思路一樣。⚠️ 但派哥這台 Mac 是 **16 GB**（2026-12-09 查），不到 32 GB 門檻，目前跑不動
 - save-sop 初篩用的本地模型是 MLX 的 Qwen3-4B，如果之後要換更強的本地模型，這顆可以當候選（要實測）
 - Ideogram 4.6 適合改商品圖、圖卡上的字，跟從零生圖是不同用途
 
