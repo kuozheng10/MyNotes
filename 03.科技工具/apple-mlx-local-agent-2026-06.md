@@ -83,4 +83,7 @@ mlx_lm.server --model mlx-community/Qwen-3.5-4B-8bit
 - 分散式推理（4 台 Mac 透過 Thunderbolt RDMA 串聯 → 3 倍效能）
 
 M4 沒有這些加速，但 MLX 本身在 M4 上仍完全可用，跑 4B–8B 模型沒問題。
+
+## 相關筆記
+
 - [[ai-weekly-inkling2-mini-ideogram-4-6-2026-12]] — Inkling 2 Mini：32 GB Mac 本機跑的開放權重寫程式模型（2026-12）
