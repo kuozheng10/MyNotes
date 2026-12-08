@@ -67,3 +67,4 @@ source: "[FB 鐵蛋存錢日記（2026-12-06）](https://www.facebook.com/photo.
 - [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：每月現金流 ETF 組合
 - [[taiwan-100b-etf-ytd-return-ranking-2026-12]]：千億級 ETF 報酬排名
 - [[00919-defensive-drawdown-dividend-2026-12]]：股海老牛：這波 0050 跌 20%、00919 只跌 9.7%（金融股過半），季配 1.25 元
+- [[high-dividend-etf-4yr-payback-ranking-00918-2026-12]]：股魚：高股息 ETF 近四年配息回本率排行，00918 回本 82%、總報酬 198%（00878 回本 50%）

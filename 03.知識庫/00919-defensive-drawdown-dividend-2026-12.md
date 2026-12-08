@@ -73,3 +73,4 @@ source: "[FB 股海老牛](https://www.facebook.com/story.php?story_fbid=1703178
 - [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：不選 0056+00878+00919 的理由
 - [[taiwan-100b-etf-ytd-return-ranking-2026-12]]：千億級 ETF 報酬排名
 - [[00631l-crash-pledge-add-strategy-2026-11]]：00631L 大跌時的加碼策略
+- [[high-dividend-etf-4yr-payback-ranking-00918-2026-12]]：股魚：高股息 ETF 近四年配息回本率排行，00918 回本 82%、總報酬 198%（00878 回本 50%）
