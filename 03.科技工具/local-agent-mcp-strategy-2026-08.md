@@ -36,3 +36,4 @@ Junjun Zhang 表示認同：自建 Agent 搭配 MCP，能同時兼顧「模型�
 - [[pxpipe-token-saving-image-compression-2026-08]] — 同作者：pxpipe文字轉圖片省token工具評估（派哥結論：不建議用在現有工作流）
 - [[weknora-tencent-enterprise-knowledge-base-2026-09]] — 騰訊開源企業知識庫框架，Agent+MCP+RAG三合一，企業規模場景的對照案例
 - [[block-buzz-ai-agent-team-chat-2026-10]] — Buzz（Block 開源）：真人＋多個 AI 在同一群組分工互審，可接 Claude Code／Codex
+- [[ai-weekly-inkling2-mini-ideogram-4-6-2026-12]] — Inkling 2 Mini：32 GB Mac 本機跑的開放權重寫程式模型（2026-12）
