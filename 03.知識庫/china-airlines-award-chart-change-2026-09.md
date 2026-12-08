@@ -130,3 +130,4 @@ category: 知識庫
 - [[outer-station-multi-segment-ticket-strategy-2026-09]] — 外站四段票/反向票/Parking/無限循環，同一原則(利用多航段規則放大機票價值)的系統化教學版
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 旅人卡直轉華航 vs 長榮：華航長程只有「充足」級才比長榮 100,000 省，稀少候補北美 105,000/歐洲 110,000 反而更貴
 - [[eva-air-shared-mileage-account-2026-12]] — 長榮共享帳戶新制（2026-12）：6 人共用哩程池、只能幫本人開票、銀行轉點能否轉入未明
+- [[virgin-atlantic-buy-points-china-airlines-phone-booking-2026-12]] — 另一條路：買維珍 VS 點數換華航票（現在要打美國/英國客服電話開票）
