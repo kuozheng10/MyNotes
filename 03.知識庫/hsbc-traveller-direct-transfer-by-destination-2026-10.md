@@ -125,3 +125,4 @@ created: 2026-10-18
 - [[qatar-privilege-club-avios-redemption-guide-2026-09]] — 卡達 Avios 系統（本篇香港→倫敦路線）
 - [[taiwan-mileage-credit-card-combo-2026-08]] — 旅人卡在三張哩程卡分工中的角色
 - [[china-airlines-award-chart-change-2026-09]] — 華航 9/16 新制三級距（充足/有限/稀少），本篇華航數字就是新制，跟這篇一致
+- [[eva-air-shared-mileage-account-2026-12]] — 長榮共享帳戶新制（2026-12）：6 人共用哩程池、只能幫本人開票、銀行轉點能否轉入未明

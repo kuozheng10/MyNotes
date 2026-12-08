@@ -348,3 +348,4 @@ Citi 申請最後一步炸掉、打客服查無 ITIN/mobile（可能沒進系統
 - [[bofa-atmos-rewards-summit-card-2026-08]] — Alaska/Atmos 聯名卡（另一條換星宇的路），申辦順序要跟花旗排開
 - [[roame-eva-mile-ticket-tool-2026-08]] — 長榮里程票查詢工具
 - [[feichangjiandan-ai-daily-miles-digest-2026-09]] — 用 AI 排程每天追蹤哩程/卡的活動變動
+- [[eva-air-shared-mileage-account-2026-12]] — 長榮共享帳戶新制（2026-12）：6 人共用哩程池、只能幫本人開票、銀行轉點能否轉入未明

@@ -129,3 +129,4 @@ category: 知識庫
 - [[china-airlines-award-chart-change-criticism-2026-09]] — 同一次改制的反方視角：「改惡」批評，長程商務艙旺季漲1.5萬~3萬哩、開票日認定沒早鳥保護
 - [[outer-station-multi-segment-ticket-strategy-2026-09]] — 外站四段票/反向票/Parking/無限循環，同一原則(利用多航段規則放大機票價值)的系統化教學版
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 旅人卡直轉華航 vs 長榮：華航長程只有「充足」級才比長榮 100,000 省，稀少候補北美 105,000/歐洲 110,000 反而更貴
+- [[eva-air-shared-mileage-account-2026-12]] — 長榮共享帳戶新制（2026-12）：6 人共用哩程池、只能幫本人開票、銀行轉點能否轉入未明
