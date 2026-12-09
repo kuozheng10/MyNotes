@@ -76,3 +76,4 @@ author: 點數旅人（FB）
 - [[us-credit-card-credits-checklist-2026-09]] — 各卡退額總表
 - [[citi-thankyou-eva-air-2026-07]] — 派哥目前的長榮累哩主線
 - [[itin-us-credit-score-equifax-bureau-pulls-2026-10]] — ITIN 怎麼查信用分數＋各銀行拉哪家信用局
+- [[chase-sapphire-visa-rumor-395-2026-12]] — 傳言：第三張 Sapphire，年費 $395，夾在 CSP/CSR 中間（2026-12）

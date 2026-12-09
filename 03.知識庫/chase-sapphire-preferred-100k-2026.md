@@ -85,3 +85,4 @@ created: 2026-06-18
 - [[us-credit-card-points-transfer-time-airlines]]
 - [[tripplus-ryan-premium-cc-1year-review-amex-csr-citi]]
 - [[us-flexible-points-systems-comparison-2026-07]]
+- [[chase-sapphire-visa-rumor-395-2026-12]] — 傳言：第三張 Sapphire，年費 $395，夾在 CSP/CSR 中間（2026-12）
