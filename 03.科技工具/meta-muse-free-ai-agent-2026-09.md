@@ -192,6 +192,31 @@ related: chatgpt-work-launch-2026-07
 3. 大家狂貼邀請碼是因為雙方都拿額度，本質是拉人頭推廣
 4. 作者是旅行社帳號，「查價差表」對他有業務用途；派哥自己用的話，查機票/飯店比價可以拿來跟 Trip.com 跳區技巧對照看看
 
+## 🆕 2026-12-11 補充：一個人用 5 個 AI 怎麼分工（Muse 還取代不了 Grok Bot）
+
+> 派哥丟 [Threads bonzz_takao（葉氏豆匠創辦人葉盈承）](https://www.threads.com/@bonzz_takao/post/DgwEueaCZ74) 說「記一下」。他把自己 5 個主力 AI 的分工整理成一張圖。
+
+| AI | 方案 | 角色 | 他怎麼用 | 強項 |
+|---|---|---|---|---|
+| **Grok Bot** | Super | 指揮中心：討論、規劃、派工 | 約 15 個專案助手（總助理、行銷、品牌、工程、社群、行程、信箱）；處理信箱、行事曆、社群發文、研究與派工 | 多個 Bot 分工協作，完成後交給他確認；雲端電腦可實際操作網頁、檔案；記得偏好、可排程 |
+| **Claude** | Pro | 程式工程師 | **Claude CLI（Claude Code）**寫程式，打造自家管理系統（4 頁面、12 模組、覆蓋約 80%）；已 40 天沒開 Claude 聊天 App | 在終端機讀懂專案、寫程式、跑測試；能做長時間開發改版；先擬計畫、確認後才動手 |
+| **Antigravity** | Google CLI | AI 程式代理 | 由 Grok Bot 透過 CLI 操控，跟 Claude 一起寫程式 | 多步驟推理、多檔案修改；保留對話紀錄，適合 SSH 遠端 |
+| **Gemini** | Pro | 生活助理、日常對話 | 日常聊天、生活大小事 | Gemini Live 語音；對話中可查 Gmail、行事曆、新增待辦 |
+| **Muse** | 台灣新上線 | 個人代理（試用中） | 像傳訊息一樣交代目標、自動拆步驟；整理 IG 收藏、規劃行程、比價 | **Meta 歷史追蹤強**（搜帳號歷史訊息很準）、自動排程；不分個別 bot，以總管為主 |
+
+**工作流程**：Grok Bot（規劃、派工）→ Claude CLI ＋ Antigravity（一起寫程式）；Gemini 日常對話、Muse 代辦試用中
+
+留言補充（作者回覆）：
+- 以前用 Codex 寫程式，覺得效率和穩定度不如 Claude，所以**退了 ChatGPT**，也就沒用過 Dot
+- Antigravity 他自己不太會操作，但**交給 Grok Bot 去操控反而用得很好**
+- 每月 AI 花費約 **NT$4,000**；Gemini 跟 Antigravity 同一份額度，他用**學生方案每月 NT$160**
+
+⚠️ 我補的：
+1. 結論是「Muse 目前取代不了 Grok Bot 的協調能力」，但 Muse 才剛在台灣上線，作者只是「稍微試用」
+2. 跟派哥的分工很像：派哥是 **Claude Code 當主力＋Gemini 做研究＋Codex 做大量實作＋openclaw 一蘭跑排程**；他多了一個「總管」Bot 負責派工給其他 AI
+3. 「AI 指揮另一個 AI 寫程式」這招（Grok Bot 操控 Antigravity），跟派哥這邊 Claude 叫 Codex 是同一個思路
+4. 學生方案價格不是一般人能用的
+
 ## 相關筆記
 
 - [[chatgpt-work-launch-2026-07]] — 同系列的ChatGPT Work分析，逐項對照Claude對應功能
