@@ -64,3 +64,4 @@ source: "[FB A+哩程玩家 社團貼文](https://www.facebook.com/groups/agamil
 - [[china-airlines-award-chart-change-2026-09]] — 華航改表，華夏哩程兌換的對照組
 - [[us-flexible-points-systems-comparison-2026-07]] — 美國點數系統，VS 是常見轉點夥伴
 - [[eva-air-shared-mileage-account-2026-12]] — 同一社團（A+哩程玩家）的長榮共享帳戶整理
+- [[muse-taiwan-usage-notes-2026-12]] — Muse 台灣開放，有人說能代打英文客服電話（未證實）
