@@ -97,3 +97,4 @@ source: "[FB 清流君（2026-12-06）](https://www.facebook.com/photo.php?fbid=
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]]：全球 ETF 退休配置
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]]：4% 法則台股回測（報酬順序風險的反面：提領期遇到先壞後好就慘）
 - [[howard-marks-long-term-investing-survive-bad-years]]：撐過壞年頭
+- [[qingliujun-1997-fixed-withdrawal-sequence-risk-2026-12]]：同作者、同期間的提領期回測（固定提領，報酬順序風險）

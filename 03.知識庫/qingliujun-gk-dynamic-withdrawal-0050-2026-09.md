@@ -186,3 +186,4 @@ GK **沒有創造額外報酬**。它能從較高初始提領率開始，是因�
 
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 領富 AI：4% 法則放台股 287 個退休月回測，1990 高點退休全股票不到 10 年領光
 - [[qingliujun-30yr-dca-taiwan-global-backtest-2026-12]] — 清流君：每月1萬台股＋全球各半30年回測，前12年虧32萬、九成收益在最後10年
+- [[qingliujun-1997-fixed-withdrawal-sequence-risk-2026-12]] — 同作者，1997 年退休固定實質提領 5%：100% 台股 23 年領光，對照動態提領

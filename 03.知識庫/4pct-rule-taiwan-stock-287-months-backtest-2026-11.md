@@ -56,3 +56,4 @@ category: 知識庫
 - [[taiwan-stock-20pct-drawdown-backtest-1967-2026]] — 台股跌 20% 後買進回測
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 退休預留 3 年生活費
 - [[smart-rebalance-2pct-base-definition-2026-11]] — 退休族補倉 2% 用初始資產算
+- [[qingliujun-1997-fixed-withdrawal-sequence-risk-2026-12]] — 清流君：1997 年退休固定提領 5%，全台股 2009 年提領率變 17.5%、2020 年領光
