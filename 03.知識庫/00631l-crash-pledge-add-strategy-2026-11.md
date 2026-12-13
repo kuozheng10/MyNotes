@@ -59,3 +59,4 @@ category: 知識庫
 - [[qingliujun-buy-borrow-die-vs-73-2026-09]] — 清流君 借貸質押 vs 七三配置
 - [[daren-631-vs-leveraged-etf-concentration-risk]] — 大仁哥：631 vs 槓桿 ETF 集中風險
 - [[00631l-not-suitable-long-term-prospectus]] — 公開說明書：正二不適合長期持有（反方）
+- [[qingliujun-crash-switch-0050-to-00631l-backtest-2026-12]] — 清流君：大跌 0050 換正二、反彈換回，30 年回測年化 8.03% 輸給 60/40 固定再平衡 10.63%

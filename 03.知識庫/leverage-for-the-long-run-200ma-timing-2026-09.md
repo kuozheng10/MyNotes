@@ -55,3 +55,4 @@ category: 知識庫
 - [[taiwan-leverage-etf-73-allocation-strategy]] — 七三配置與致富心路，「下跌是進場門票」的加碼邏輯，跟本篇的均線濾網是互補的兩套風險控制工具
 - [[investment-正2-define-problem-first]] — 先定義問題再選工具的框架，可以拿本篇的均線濾網當作其中一個候選工具來對照評估
 - [[00631l-not-suitable-long-term-prospectus]] — 發行商官方說明書視角的正2長期持有風險，可以跟本篇的實測回測數字對照參考
+- [[qingliujun-crash-switch-0050-to-00631l-backtest-2026-12]] — 清流君：大跌 0050 換正二、反彈換回，30 年回測年化 8.03% 輸給 60/40 固定再平衡 10.63%
