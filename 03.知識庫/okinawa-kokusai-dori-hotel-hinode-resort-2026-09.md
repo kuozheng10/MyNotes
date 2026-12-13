@@ -92,6 +92,7 @@ category: 知識庫
 
 - [[okinawa-onna-blisstia-suites-resort-2026-10]] — 恩納 BLISSTIA 新飯店（中部，全套房有廚房）
 - [[okinawa-nakijin-tabinoteitaku-villa-2026-10]] — 北部今歸仁同品牌「旅の邸宅」獨棟古民家（近美麗海水族館，親子自駕＋BBQ）
+- [[naha-royal-park-hotel-iconic-2026-12]] — 那霸皇家公園酒店標誌性（2026/01 新開幕，縣廳前站 2~3 分鐘，可住 3 人）
 
 - [[kawaguchiko-the-garden-fuji-view-apartment-hotel-2026-10]] — 同一位作者推薦的河口湖富士山景公寓式旅館
 - [[jta-okinawa-cheap-flight-deal-2026-12]] — 台北⇄沖繩特價機票(JTA，2026/12出發)，同行程規劃可搭配
