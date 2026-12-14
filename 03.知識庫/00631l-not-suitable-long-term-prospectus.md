@@ -99,3 +99,5 @@ source: 退休研究室@substack（派哥貼文轉貼，無原始連結）
 - [[00406a-covered-call-monthly-dividend-tradeoff-2026-10]] — 00406A 月配息 Covered Call 的取捨，一樣是「讀公開說明書看產品代價」
 
 - [[etf-expense-ratio-vs-leveraged-net-return-2026-12]] — 內扣費用率：同級比成本、跨級比淨報酬（2020 正2 扣完費用還比兩倍 0050 多 5%）
+
+- [[leveraged-etf-1.4x-myth-trainor-2026-12]] — 鼠叔：「正2只有1.4倍」是2008模擬假設下的結論，2026同作者新論文指傳統模型在高報酬高波動時會低估正2；真正風險是撐不撐得住回撤
