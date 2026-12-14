@@ -45,3 +45,4 @@ category: 科技工具
 - [[roame-eva-mile-ticket-tool-2026-08]] — 長榮里程票工具
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]] — 國泰 CUBE 小樹點換亞萬
 - [[meta-muse-free-ai-agent-2026-09]] — 任務模式另一個用法：跨區註冊 Meta Muse
+- [[muse-seats-aero-award-monitor-2026-12]] — Muse＋Seats.aero API 每小時監控哩程票，官網核實三件事才通知

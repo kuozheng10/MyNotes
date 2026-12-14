@@ -147,3 +147,4 @@ related: chatgpt-work-launch-2026-07
 - [[chatgpt-work-launch-2026-07]] — 同系列的ChatGPT Work分析，逐項對照Claude對應功能
 - [[us-credit-card-credits-checklist-2026-09]] — 派哥現有的信用卡退額靜態總表，這篇Muse技巧如果要落地，會是把這張表變成自動提醒系統的參考做法
 - [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini 任務模式另一個用法：每週自動查機票
+- [[muse-seats-aero-award-monitor-2026-12]] — Muse＋Seats.aero API 每小時監控哩程票，官網核實三件事才通知

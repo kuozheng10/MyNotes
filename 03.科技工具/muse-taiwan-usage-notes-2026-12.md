@@ -203,3 +203,4 @@ related: meta-muse-free-ai-agent-2026-09
 - [[chatgpt-work-launch-2026-07]] — ChatGPT Work，同系列消費級 AI Agent
 - [[block-buzz-ai-agent-team-chat-2026-10]] — 真人＋多個 AI 在同一群組分工（跟 5 個 AI 分工那段同一思路）
 - [[virgin-atlantic-buy-points-china-airlines-phone-booking-2026-12]] — 要打英文電話開票的案例，有人說 Muse 能代打（未證實）
+- [[muse-seats-aero-award-monitor-2026-12]] — Muse＋Seats.aero API 每小時監控哩程票，官網核實三件事才通知
