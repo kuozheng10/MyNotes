@@ -60,3 +60,4 @@ category: 知識庫
 - [[0050-missing-best-worst-days-backtest-2016-2026]] — 長股先生：0050 錯過最大漲/跌 10 天回測，躲不過就別猜
 - [[qingliujun-30yr-dca-taiwan-global-backtest-2026-12]] — 清流君：每月1萬台股＋全球各半30年回測，前12年虧32萬、九成收益在最後10年
 - [[qingliujun-crash-switch-0050-to-00631l-backtest-2026-12]] — 清流君：大跌 0050 換正二、反彈換回，30 年回測年化 8.03% 輸給 60/40 固定再平衡 10.63%
+- [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20
