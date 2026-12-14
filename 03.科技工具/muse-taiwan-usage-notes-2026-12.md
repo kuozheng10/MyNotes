@@ -20,6 +20,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 能做什麼：9 個房間功能地圖＋權限設定
 - 調教：4 條家規（不會先查、存記憶、用熟才變 skill、每週大掃除）
 - 設定大全：電腦王 10 大功能（頭像、@muse.ai 信箱、SOUL.md、匯入記憶、關訓練）
+- 應用點子：用 Muse 做 5 個小程式（比價、健身、台股、旅遊、知識庫）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -196,6 +197,20 @@ related: meta-muse-free-ai-agent-2026-09
 2. 第 10 點預設開啟，如果還沒關，信件跟對話都會進 Meta 訓練
 3. 第 6 點匯入記憶：Claude 這邊的 memory 是本機檔案，不是 claude.ai 對話，匯出 .zip 只會帶 claude.ai 網頁版的對話；要給 Muse 背景，用方式一的 2,000 字摘要比較乾淨，**記得別放持股、帳號等敏感資料**
 4. @muse.ai 信箱「驗證過的信箱寄來 = 本人指令」：等於多一個指令入口，被冒名寄信的風險要留意
+
+## 用 Muse 做 5 個小程式當自己的 AI 工具箱（2026-12-13）
+
+> 來源：[Threads @greendaytw](https://www.threads.com/share/BAVICsN2wN)，5.2 萬次瀏覽。貼文只列名稱跟用途，沒附做法或 prompt。
+
+| 小程式 | 用途 |
+|---|---|
+| Global Price Finder | 全球比價：購物、飯店、機票搜尋比價 |
+| Fit OS | 健身：訓練紀錄、重量追蹤、飲食營養 |
+| Taiwan Stock Lab | 台股：AI 選股、籌碼、隔日強勢股、波段策略 |
+| Travel OS | 旅遊：行程、住宿交通、旅費記帳、預算 |
+| Muse Lab | 知識庫：自動蒐集 Muse 教學、AI 技巧、自動化流程 |
+
+**對派哥**：這 5 個派哥大多已經有了，而且是用 Claude Code 做的——旅費記帳＝My Wallet Trip、知識庫＝MyNotes＋GBrain、Muse 教學蒐集＝Muse 收件匣、機票比價＝Trip.com 查票＋[[muse-seats-aero-award-monitor-2026-12]]。可以參考的是「健身管理」（派哥記帳裡有羽球、律動課，但沒有訓練紀錄）。
 
 ## 相關筆記
 
