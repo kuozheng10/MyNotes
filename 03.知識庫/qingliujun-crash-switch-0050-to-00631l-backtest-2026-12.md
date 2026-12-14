@@ -89,4 +89,4 @@ category: 知識庫
 - [[leverage-for-the-long-run-200ma-timing-2026-09]] — 200 日均線濾網 vs 固定槓桿
 - [[00631l-not-suitable-long-term-prospectus]] — 公開說明書：正二不適合長期持有
 - [[qingliujun-30yr-dca-taiwan-global-backtest-2026-12]] — 清流君 30 年定期定額回測
-- [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20
+- [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20% 續抱/停損/六四回測，續抱 8 波最快回本，停損 8 次都買更貴，2008 例外六四最抗跌

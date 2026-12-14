@@ -52,4 +52,4 @@ category: 知識庫
 - [[smart-rebalance-2pct-base-definition-2026-11]] — 聰明再平衡：連續下跌中什麼都不做反而虧最少
 - [[aliang-three-swords-leveraged-etf-strategy]] — 阿良：正二超過 35–40% 就賣
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 4% 法則台股回測
-- [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20
+- [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20% 續抱/停損/六四回測，續抱 8 波最快回本，停損 8 次都買更貴，2008 例外六四最抗跌
