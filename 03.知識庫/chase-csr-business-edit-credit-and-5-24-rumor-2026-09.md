@@ -46,3 +46,4 @@ category: 知識庫
 - [[us-credit-card-2026-06]] — 美卡候選清單總覽
 - [[capital-one-venture-x-business-card]] — 另一張商業卡選項
 - [[chase-sapphire-reserve-first-year-135-2026-10]] — 點數旅人：CSR 首年等效年費約 $135 的算法＋對派哥評估
+- [[us-cards-december-apply-triple-credits-2026-12]] — 點數旅人：12 月辦卡跨 3 個年度拿 3 次退額的倒賺表（Amex Plat 倒賺 $3,355、CSR $2,610）+ CSR Business／Amex Biz Plat 商業卡推薦

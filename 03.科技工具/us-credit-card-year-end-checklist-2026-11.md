@@ -58,3 +58,4 @@ Bilt 明年改版，舊戶要保留 **4% Flexible Bilt Cash** 得手動選。官
 - [[us-premium-cards-renewal-checkup-2026-10]] — 高階卡續卡健檢
 - [[chase-csr-business-edit-credit-and-5-24-rumor-2026-09]] — CSR The Edit 退額
 - [[ana-ihg-partnership-status-match-2027]] — ANA × IHG 2027 送房晚
+- [[us-cards-december-apply-triple-credits-2026-12]] — 點數旅人：12 月辦卡跨 3 個年度拿 3 次退額的倒賺表（Amex Plat 倒賺 $3,355、CSR $2,610）+ CSR Business／Amex Biz Plat 商業卡推薦
