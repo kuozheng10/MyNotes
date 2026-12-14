@@ -21,6 +21,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 調教：4 條家規（不會先查、存記憶、用熟才變 skill、每週大掃除）
 - 設定大全：電腦王 10 大功能（頭像、@muse.ai 信箱、SOUL.md、匯入記憶、關訓練）
 - 應用點子：用 Muse 做 5 個小程式（比價、健身、台股、旅遊、知識庫）
+- 協作：日韓用戶 3 種接法（Muse 當經理／裝進虛擬機／Tailscale 連回家）＋ Tailscale 是什麼
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -211,6 +212,44 @@ related: meta-muse-free-ai-agent-2026-09
 | Muse Lab | 知識庫：自動蒐集 Muse 教學、AI 技巧、自動化流程 |
 
 **對派哥**：這 5 個派哥大多已經有了，而且是用 Claude Code 做的——旅費記帳＝My Wallet Trip、知識庫＝MyNotes＋GBrain、Muse 教學蒐集＝Muse 收件匣、機票比價＝Trip.com 查票＋[[muse-seats-aero-award-monitor-2026-12]]。可以參考的是「健身管理」（派哥記帳裡有羽球、律動課，但沒有訓練紀錄）。
+
+## 日韓用戶怎麼讓 Muse 跟 Claude Code／ChatGPT 協作：3 種接法＋Tailscale（2026-12-15）
+
+來源：一股GoodJob（叫 Muse 整理 30 多則日韓用戶 Threads 貼文）https://www.facebook.com/share/p/14uupvFjH4t/
+
+> 白話：很多日韓用戶讓 Muse 當「總管」，Claude Code、ChatGPT 當「員工」，自己只驗收。作者反過來：Claude 當主控，用 WhatsApp 網頁版派工給 Muse 跟 Cue。
+
+### 接法一｜Muse 當經理，你只要驗收
+- Muse 下指令、交接，Claude Code 跟 ChatGPT 負責做，做完交回來人檢查
+- 有人讓 Muse 當唯一入口，由它決定後面叫哪個工具
+- 也有人反過來：Claude 負責想、寫內容，Muse 負責執行——因為 Muse 有自己的信箱、可連 Gmail，App 關掉它也會繼續跑
+
+### 接法二｜把別家 AI 工具裝進 Muse 的虛擬機
+- Muse 在雲端有一台虛擬機，有人在裡面裝 Codex、Claude Code，要用時直接叫
+- 也有人反過來：讓寫程式的 AI 把查資料、整理、發文這些跑腿丟給 Muse，省自己的額度
+
+### 接法三｜用 Tailscale 把 Muse 連回家裡的電腦
+- Muse 在雲端、檔案在家裡電腦，中間用 Tailscale 接起來
+- 手機丟一句話給 Muse → 它整理好再派給家裡電腦上的 Claude 寫程式、找檔案 → 人最後驗收
+- 還有人在電腦上架一個任務板：Claude Code 把需求貼上去，Muse 撿走做完再貼回來
+
+### 💡 Tailscale 是什麼？
+- **一個免費（個人版）的「私人網路」工具**：在手機、家裡 Mac、雲端主機各裝一個 Tailscale，它們就像在同一個家用 Wi-Fi 底下，可以直接互連
+- 不用設定路由器、不用開 port、不用公開 IP；底層是 WireGuard 加密，只有你登入同一帳號的裝置看得到彼此
+- 常見用法：在外面用手機 SSH 回家裡 Mac、遠端存取家裡 NAS／檔案、讓雲端 AI（例如 Muse 虛擬機）呼叫家裡電腦上的 Claude Code
+- 對派哥：這就是「讓雲端 AI 碰到本機 MyClaude／MyNotes」的那條管子；目前 Mac 上沒裝。類似概念見 [[vscode-dev-agents-remote-tunnel]]（VS Code 的 Remote Tunnel）
+- ⚠️ 安全：等於把家裡電腦開一個門給雲端 AI，權限要收緊（只開必要資料夾/指令），配合下面「權限全開有疑慮」的提醒
+
+### 把記憶放在自己手上，換 AI 不用重教
+- 不靠任何一家的內建記憶：資料、規則、每日紀錄放自己的 GitHub／Obsidian／Notion，每個 AI 讀寫同一份
+- 有人把 Obsidian 當所有 AI 的共用記憶庫，Claude、ChatGPT、Muse 的紀錄全收在一起
+- 今天換更便宜、更強的模型，接上同一份資料就能上工（＝派哥現在 MyNotes + GBrain 的做法）
+
+### 踩過的坑與風險
+- 自己網站開了防機器人保護 → 派 Muse 定時送過去的資料全被擋，自己的 Muse 被當成機器人
+- 在 Muse 虛擬機裝別家工具、或包成 API 給別的程式用 → 可能違反 AI 公司服務條款
+- 權限全開又把記憶接上去 → 資安有疑慮
+- 作者自己用法：派 Muse 寫社群文案初稿，手感不錯（應該吃了很多社群訓練資料）
 
 ## 相關筆記
 
