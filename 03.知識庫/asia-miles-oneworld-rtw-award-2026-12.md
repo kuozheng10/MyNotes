@@ -70,3 +70,5 @@ saved: 2026-12-13
 - [[taiwan-airlines-4segment-external-ticket-guide]]
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]]
 - [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]]
+
+- [[asia-miles-reward-journey-campaign-2026-12]]：亞萬「賞里啟程」7 任務活動（到 2027/1/16）
