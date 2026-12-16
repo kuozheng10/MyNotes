@@ -53,3 +53,4 @@ category: 知識庫
 - [[qatar-privilege-club-avios-redemption-guide-2026-09]] — 卡達 Avios 兌換表與國泰第五航權細節
 - [[hsbc-traveler-card-points-redemption-tips]] — 匯豐旅人卡點數轉 Avios
 - [[citi-thankyou-eva-air-2026-07]] — 派哥 2027 日本商務艙主要路線（長榮）
+- [[avios-subscription-beginner-guide-2026-12]]：Avios 訂閱制新手比較（卡達／芬航／英航）

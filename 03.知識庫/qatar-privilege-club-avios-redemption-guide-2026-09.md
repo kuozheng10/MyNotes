@@ -106,3 +106,4 @@ related: hsbc-traveler-card-points-redemption-tips
 - [[eva-air-mile-redemption-guide-2026]] — 長榮哩程主力規劃，可對照Avios系統的兌換效率
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 旅人卡直轉卡達(即時到帳)做香港→倫敦：103,000 Avios + NT$19,435，Combine my Avios 搬去英航
 - [[finnair-avios-sale-50off-2026-11]] — 2026-11 芬航 Avios 5折+10%特賣（買到11/16），買來1:1轉卡達開國泰第五航權台北→大阪商務16,500哩
+- [[avios-subscription-beginner-guide-2026-12]]：Avios 訂閱制新手比較（卡達／芬航／英航）
