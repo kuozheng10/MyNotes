@@ -78,3 +78,4 @@ related: capital-one-venture-x-business-card, citi-custom-cash-tripplus-miles-st
 - [[randy-top5-hotel-cobrand-cards-2026-11]] — Randy 最實用的五張酒店聯名卡（Aspire／大聰明／IHG Premier Select／Choice／Wyndham）
 - [[buy-iphone-best-us-credit-card-2026-09]] — 買iPhone該用哪張美卡：延長保固/回饋率/湊開卡禮消費門檻
 - [[us-credit-card-high-welcome-bonus-top10-2026-10]] — 同作者 Randy 的「短期衝開卡禮」清單（2026-10 版），跟本篇長期持有角度互補
+- [[vincent-chao-2027-credit-card-framework-hk-oneworld-2026-12]] — V神 2027 信用卡框架：非美元刷 Atmos Summit、美元刷樂天樂翔，每張卡只管一個場景

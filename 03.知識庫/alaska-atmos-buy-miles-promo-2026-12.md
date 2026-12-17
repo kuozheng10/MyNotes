@@ -61,3 +61,4 @@ category: 知識庫
 - [[mileage-award-value-per-mile-2026-10]] — 每哩價值怎麼算
 - [[seats-aero-chrome-extension-2026-07]] — 查哩程票工具
 - [[starlux-cosmile-first-class-2026-attack-guide]] — 星宇哩程攻略
+- [[vincent-chao-2027-credit-card-framework-hk-oneworld-2026-12]] — V神 2027 信用卡框架：非美元刷 Atmos Summit、美元刷樂天樂翔，每張卡只管一個場景

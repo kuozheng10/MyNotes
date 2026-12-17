@@ -54,3 +54,4 @@ category: 科技工具
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]] — 國泰小樹點轉 Asia Miles
 - [[rakuten-alliant-checking-250-bonus-2026-11]] — Rakuten 返利
 - [[flying-blue-family-iou-schedule-change-2026-11]] — Flying Blue（Rove 也能轉）
+- [[vincent-chao-2027-credit-card-framework-hk-oneworld-2026-12]] — V神 2027 信用卡框架：非美元刷 Atmos Summit、美元刷樂天樂翔，每張卡只管一個場景

@@ -278,3 +278,4 @@ Randy 官方說法：「若未來打算兌換寰宇一家／星宇的哩程機�
 - Summit 有每年 25K 同行券、貴賓室券、海外 3x；Ascent 沒有。之前結論不變：要長期持有 → Summit
 - BoA **沒有家族限制**，兩張都能各拿開卡禮；但受 **2/3/4 規則** 跟「12 個月內新卡 ≥3 張就拒」限制
 - 想辦 Ascent 的話，就是多一次 80K 點的機會；先排好 Summit 跟 Chase 的順序再說
+- [[vincent-chao-2027-credit-card-framework-hk-oneworld-2026-12]] — V神 2027 信用卡框架：非美元刷 Atmos Summit、美元刷樂天樂翔，每張卡只管一個場景
