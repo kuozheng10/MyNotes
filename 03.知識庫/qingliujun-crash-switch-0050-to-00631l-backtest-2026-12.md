@@ -90,3 +90,4 @@ category: 知識庫
 - [[00631l-not-suitable-long-term-prospectus]] — 公開說明書：正二不適合長期持有
 - [[qingliujun-30yr-dca-taiwan-global-backtest-2026-12]] — 清流君 30 年定期定額回測
 - [[qingliujun-0050-down-20pct-hold-vs-stoploss-2026-12]] — 清流君：0050 套牢 20% 續抱/停損/六四回測，續抱 8 波最快回本，停損 8 次都買更貴，2008 例外六四最抗跌
+- [[0050-vs-00675l-3m-interval-backtest-afei-2026-12]] — 阿肥：305 萬組起訖日全算，正二勝率 91.84%、持有 5 年以上 100%，但 MDD -55%

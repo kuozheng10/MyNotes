@@ -61,3 +61,4 @@ author: 鼠叔（FB 粉專「鼠辣觀點」，2026-12-08）
 - [[00631l-crash-pledge-add-strategy-2026-11]] — 崩盤質押加碼
 - [[leverage-for-the-long-run-200ma-timing-2026-09]] — 槓桿長期持有＋200MA 擇時
 - [[etf-expense-ratio-vs-leveraged-net-return-2026-12]] — 費用率 vs 槓桿淨報酬
+- [[0050-vs-00675l-3m-interval-backtest-afei-2026-12]] — 阿肥：305 萬組起訖日全算，正二勝率 91.84%、持有 5 年以上 100%，但 MDD -55%
