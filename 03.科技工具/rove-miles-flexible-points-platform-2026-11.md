@@ -85,7 +85,7 @@ category: 科技工具
 
 ### 對派哥
 
-- 你有 Ultra Mobile 美國門號（[[reference_ultra_mobile_paygo_sim]] 在 memory），可收簡訊註冊
+- 你有 Ultra Mobile 美國門號，可收簡訊註冊
 - 適合要換日航商務艙獎勵票時一次補哩；沒有明確兌換計畫就不要買
 
 ## 相關筆記
