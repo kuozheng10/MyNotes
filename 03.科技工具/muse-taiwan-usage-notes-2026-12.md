@@ -22,6 +22,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 設定大全：電腦王 10 大功能（頭像、@muse.ai 信箱、SOUL.md、匯入記憶、關訓練）
 - 應用點子：用 Muse 做 5 個小程式（比價、健身、台股、旅遊、知識庫）
 - 協作：日韓用戶 3 種接法（Muse 當經理／裝進虛擬機／Tailscale 連回家）＋ Tailscale 是什麼
+- 串接：Muse ⇄ LINE 兩個方向（MCP 推播／webhook 橋接 muse-cli）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -250,6 +251,38 @@ related: meta-muse-free-ai-agent-2026-09
 - 在 Muse 虛擬機裝別家工具、或包成 API 給別的程式用 → 可能違反 AI 公司服務條款
 - 權限全開又把記憶接上去 → 資安有疑慮
 - 作者自己用法：派 Muse 寫社群文案初稿，手感不錯（應該吃了很多社群訓練資料）
+
+## Muse ⇄ LINE 怎麼接：兩個方向（2026-12-16）
+
+來源：Andy Zhang @ 台灣Muse玩家交流區 https://www.facebook.com/share/p/1EevMSFdDo/ ；完整文章 https://wonderagent.tw/tech/muse-line-integration/
+
+> 白話：Muse 沒有公開 API，也沒接 LINE。但「Muse 通知你」可以走官方的路；「你從 LINE 叫 Muse 做事」只能走非官方逆向工具，有被停帳號的風險。
+
+先懂結構：Muse 是 Meta 雲端的一台 Linux 虛擬機，對外連線都要經過守門代理 Sentinel 放行。**Muse 往外打可以**（能連公開網路上的 MCP、REST API）；**外面往 Muse 打不行**，它也連不到你家電腦。
+
+### 方向一｜Muse → LINE：自訂連接器＋自架 MCP（官方、建議先做）
+- 自己架一個只有 **`notify_owner(text)` 一個工具**的 MCP 伺服器，收件人寫死在伺服器，Muse 只能決定內容、不能決定發給誰
+- 伺服器自己限速（例如一天 20 則）；LINE 權杖放伺服器 secret，**不交給 Muse**（Meta 不審自建連接器，給了權杖它就能對所有好友群發）
+- 要公開網址＋streamable HTTP，Cloudflare Workers 就夠
+- 接法：在 Muse 對話裡請它「用這個 MCP 建自訂連接器、用安全憑證框跟我要金鑰、測試、存成技能，以後整理完收件匣用 notify_owner 傳重點給我」
+- 則數：push 每人算 1 則，台灣免費方案每月 200 則；只推自己一天 5 則約 150 則/月
+- 缺點：只能單向，你在 LINE 回話 Muse 收不到
+
+### 方向二｜LINE → Muse：webhook 橋接 muse-cli（非官方、風險自負）
+- 社群工具 **muse-cli**（MIT）逆向 Muse 網頁版協定，借瀏覽器已登入的 cookie：`muse-cli send "訊息" --wait 120` 會等 Muse 回完、輸出 JSON
+- 橋接程式：LINE webhook 驗簽 → 只放行自己的 userId → 叫「輸入中」動畫 → 丟給 muse-cli
+- **45 秒內**回完就用 reply（免費、不計則數，回覆權杖一分鐘失效）；超過就先回「處理中」，做完用 push（算 1 則）
+- 作者已做成開源 **line-muse-bridge**（Windows 雙擊安裝，網頁填四步）；Windows 另有 Muse4AI（本機 REST，禁商用）
+- 風險：**Muse 條款禁止逆向**，帳號可能被停；內部協定一改就斷；電腦要一直開、cookie 過期要重匯；cookie 外洩＝帳號外洩
+
+### 安全紅線
+- LINE 官方帳號任何人都能加好友傳訊息，Muse 又連著你的信箱、行事曆 → 不檢查發訊人等於讓陌生人一句提示注入就叫它回傳你的信
+- 只放行自己的 userId、**不要拿來做對外客服**、MCP 只給窄工具、所有金鑰放 secret
+
+### 對派哥
+- 你主要用 Telegram 不是 LINE，但**方向一的設計可以直接搬**：架一個只會 `notify_owner` 的 MCP → 推到 Telegram（用**另一個** bot，不要動 Claude Code 在用的 TG bot）
+- 好處：現在 Muse 是存草稿到 Drive `_muse_inbox`、17:00 才統一 TG 通知；改成 Muse 做完 seats.aero 監控等任務就即時推播
+- 方向二不建議：違反條款、你的 Muse 有連 Gmail，風險不划算
 
 ## 相關筆記
 
