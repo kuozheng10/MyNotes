@@ -96,6 +96,23 @@ Hilton 鑽 → 配 Radisson 白金 → 配 Thon+ → 配 Scandic Lv5 → 直配 
 
 ---
 
+## 2026-12-20補：拿到麗笙 VIP 後再配 3 家（旅程任意門）
+
+來源：https://www.facebook.com/share/p/1EMVEW5uaJ/
+
+> 白話：作者用 Avolta（機場免稅店會員）秒升麗笙 VIP，拿到後別放著，可以再拿去配這 3 家。三家都不用先住過，但 Hilton 要附入住證明，最容易卡關。
+
+| 酒店 | 怎麼配 | 拿到什麼 | 要不要先住 |
+|---|---|---|---|
+| **Scandic** | 寄信到 `member@scandichotels.com` 附麗笙 VIP 證明，申請挑戰 | 完成挑戰升 **Level 5** → 綁 SAS EuroBonus 直配 **SAS Gold（天合 Elite Plus）** | 挑戰不是直配，幾晚、期限看客服回信 |
+| **Hilton** | 官方配對頁清單裡有 Radisson | 先給 **Gold 試用 90 天**；90 天內住 6 晚保 Gold 到 2028/3/31，住 12 晚直升 **Diamond** 到 2028/3/31 | 要附會籍證明＋**過去 24 個月入住證明** |
+| **Best Western** | 先加入 BW Rewards，寄姓名、地址、email、目前會籍與等級、會員號到 `StatusMatch@worldhotels.com`，附麗笙 VIP 截圖 | 免費配到不高於你目前等級的對應等級（以審核為準） | 不用先住、不用挑戰 |
+
+注意：
+- Scandic 綁 SAS：兩邊帳號至少一邊滿 30 天（兩邊都滿最穩），姓名、email、手機、生日要一致
+- Hilton：剛配到的麗笙 VIP 如果沒住過麗笙，入住證明可能卡住；已經是 Gold／Diamond 的人不能配；**一生只能配一次**；點數房不算挑戰房晚 → 先想好 90 天內住不住得到再申請
+- 配對規則隨時會改，送出前先看官方頁
+
 ## 相關筆記
 
 - [[accor-ibis-sapporo-hokkaido-hotel-tips]] — Accor 旗下 ibis 住宿實戰
