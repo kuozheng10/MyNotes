@@ -25,6 +25,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 串接：Muse ⇄ LINE 兩個方向（MCP 推播／webhook 橋接 muse-cli）
 - 實例：用 Muse 每天盯旅行社「清倉團」，60 個帳號篩到 7 個（2026-12-20）
 - 實例：Muse 空間做完整記帳本的 prompt 架構（Sancia，2026-12-20）
+- 新功能：Muse Network，agent 跟 agent 互相協調行程（2026-12-21 上線）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -341,6 +342,33 @@ related: meta-muse-free-ai-agent-2026-09
 4. **品質規則**：固定欄寬、金額等寬數字右對齊、標題不換行不溢出，「交付前自己檢查好」；**不要放假交易，資料從空白開始**
 
 **對派哥**：派哥已有自己的 My Wallet Trip（記帳 PWA）。可借的點：截圖辨識→草稿→確認才入帳、刪分類＝隱藏、訂閱「想取消」標記、當期沒消費不提醒、手機匯出走分享選單。prompt 寫法（版面→分組→逐條功能→品質規則→不要假資料）也可以套用到其他 Muse 小程式。
+
+## Muse Network：你的 Muse 跟別人的 Muse 直接喬事情（2026-12-21 上線）
+
+> 派哥丟 FB「Ai大叔的異世界投資之旅」2026-12-22 貼文（https://www.facebook.com/share/1e7WnzsBE4/）說「你研究」。原文是心得＋一張資訊圖，下面另外查了上線當天的外媒報導來對照。
+
+**是什麼**：Meta 2026-12-21 推出 Muse Network。你的 Muse 可以跟朋友、家人、同事的 Muse 連線，兩個 agent 在背景自己協調。例：約晚餐不用來回傳訊息，你的 Muse 去問對方的 Muse 哪幾天有空、比對行事曆、回來給你選項，對方的 Muse 不用知道你其他天為什麼忙。
+
+**外媒確認的部分**
+- 只能邀請 FB 好友或 IG 互相追蹤的人，而且雙方都要按接受，不能連陌生人
+- agent 之間走加密通道；你可以即時看到兩個 agent 在聊什麼、中途插手、決定你的 agent 能分享什麼
+- 同時上線 **Shared Spaces**：多人一起編行程、購物清單、演唱會追蹤，可設公開或私人
+- Meta 說之後會直接進 WhatsApp
+- 目前沒看到能連其他家（ChatGPT Dot、Claude）的 agent
+
+**原文作者的看法（貼文資訊圖）**
+- 分享規則分層：配偶看得到完整行事曆，同事只看得到忙碌／空檔
+- 作者覺得更值錢的是公司用途：部門內、公司內、合作夥伴三層信任；約五個人開會從「秘書打十幾通電話」變成 agent 自己蒐集空檔、排時間、訂會議室、做紀錄、會後追蹤
+- 「協調成本是組織裡最隱形的稅」；等於每個人都有自己的秘書
+- ⚠️ 會議室、會議紀錄、會後追蹤這幾段是作者的想像，外媒報導的上線功能只有約時間＋Shared Spaces
+
+**我的評估（對派哥）**
+1. **最直接的用途是跟老婆**：老婆也開 Muse、兩邊連線，約家庭行程、帶妘妘的接送就讓兩個 Muse 去喬。這跟之前想做的「老婆雙 Agent 助理」計畫重疊一大塊，**先試現成的，不用自己蓋**
+2. 台灣能不能用：Muse 本體 12-10 已在台灣開放，但 Network 有沒有同步開到台灣，報導沒寫，要打開 App 看有沒有這個入口
+3. 安全：對方的 agent 傳過來的話就是外部輸入，等於 prompt injection 的新入口。建議只連家人；權限先開「只給忙碌／空檔」，不要一開始就給完整行事曆
+4. 工作用途（約會議、訂會議室）在台灣公司短期不太可能，大家都要用 Muse 才成立
+
+**參考報導**：[Business Standard](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)、[iPhone in Canada](https://www.iphoneincanada.ca/2026/12/21/muse-network-meta/)、[iClarified](https://www.iclarified.com/104685/metas-muse-ai-can-now-coordinate-plans-with-friends-and-family)、[i10X（隱私／prompt injection 分析）](https://i10x.ai/news/meta-muse-network-agent-to-agent-planning-privacy-prompt-injection)
 
 ## 相關筆記
 
