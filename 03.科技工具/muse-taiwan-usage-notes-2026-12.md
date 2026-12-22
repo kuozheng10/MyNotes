@@ -26,6 +26,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 實例：用 Muse 每天盯旅行社「清倉團」，60 個帳號篩到 7 個（2026-12-20）
 - 實例：Muse 空間做完整記帳本的 prompt 架構（Sancia，2026-12-20）
 - 新功能：Muse Network，agent 跟 agent 互相協調行程（2026-12-21 上線）
+- 教學：任務委派三要素＋排程範本（steven002640，2026-12-22）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -369,6 +370,32 @@ related: meta-muse-free-ai-agent-2026-09
 4. 工作用途（約會議、訂會議室）在台灣公司短期不太可能，大家都要用 Muse 才成立
 
 **參考報導**：[Business Standard](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)、[iPhone in Canada](https://www.iphoneincanada.ca/2026/12/21/muse-network-meta/)、[iClarified](https://www.iclarified.com/104685/metas-muse-ai-can-now-coordinate-plans-with-friends-and-family)、[i10X（隱私／prompt injection 分析）](https://i10x.ai/news/meta-muse-network-agent-to-agent-planning-privacy-prompt-injection)
+
+## 把 Muse 當員工：任務講清楚三件事＋把重複的事排進排程（2026-12-22）
+
+> 派哥丟 Threads @steven002640「Muse AI 代理教學文一」（https://www.threads.com/share/IA9VKOzVY）說「研究一下」。短文，重點是 prompt 範本。
+
+**第一招：交代任務講清「目標、限制、交付」**
+
+| 範例 | 目標 | 限制 | 交付 |
+|---|---|---|---|
+| 查台北到曼谷機票 | 機票價格 | 預算 12,000 內、只查價不訂票 | 表格 |
+| 銀行、證券通知 | 彙報 | 確認是本人操作才移垃圾桶 | 彙報 |
+| 好市多螢幕特價 | 比價 PChome、蝦皮 | 比較便宜才通知 | 通知 |
+| 明天各大醫院眼科門診 | 醫師、時段、能否網路掛號 | — | 表格 |
+
+- 作者說查到醫師後也可以叫它直接掛號，但要**等用熟、信任了**才把個資給它，而且要交代「個資不可記錄，要用一律先問我」
+
+**第二招：把重複的事排進排程**
+- 每天：08:45 整理今明行程＋台北天氣＋財經/AI 新聞各 10 則＋台積電 ADR＋台指期夜盤；16:00 提醒吃藥、23:30 提醒點眼藥水；16:30 報日韓股市；每天追東京機票飯店，大優惠才通知
+- 生活：每週一查星巴克買一送一、每週五查週末天氣推薦行程、繳費日前 3 天提醒（列金額和方式）
+- 結語：「問問題得到答案，交任務得到結果」
+
+**我的評估（對派哥）**
+1. 「目標／限制／交付」這個框架很實用，跟給 Claude 下指令是同一套；尤其「只查價不訂票」這種**明講不准做的事**，對會操作網頁的 agent 很重要
+2. 派哥大部分已經有了，不用在 Muse 重做：晨報（Claude 晨報＋Notion）、繳款提醒（cc_processor 自動建）、機票監控、投資報價排程。重複做兩套反而會收到兩份通知
+3. 適合丟給 Muse 的是「要上網找、沒有 API」的小事：星巴克買一送一、好市多特價比價、週末天氣推薦行程、門診查詢。這類用 Muse 排程比自己寫爬蟲省事
+4. 「銀行通知確認後移垃圾桶」不建議：等於讓 Muse 讀信又刪信，是 prompt injection 攻擊面，而且派哥的銀行信有 cc_processor 在處理，別讓兩邊搶同一封信
 
 ## 相關筆記
 
