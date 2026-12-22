@@ -79,3 +79,4 @@ category: 旅遊
 - [[aerolopa-seat-selection-app-2026-09]] — 選位 App（這次清邁行程選位用過）
 - [[transit-layover-guide-2026-06]] — 轉機攻略
 - [[feichangjiandan-ai-daily-miles-digest-2026-09]] — 每日哩程／機票好康彙整
+- [[taipei-bangkok-starlux-eva-9k-2026-12]] — 台北－曼谷 星宇 8,980／長榮 9,313 直飛來回（2026-12）
