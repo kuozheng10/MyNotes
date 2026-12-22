@@ -371,6 +371,21 @@ related: meta-muse-free-ai-agent-2026-09
 
 **參考報導**：[Business Standard](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)、[iPhone in Canada](https://www.iphoneincanada.ca/2026/12/21/muse-network-meta/)、[iClarified](https://www.iclarified.com/104685/metas-muse-ai-can-now-coordinate-plans-with-friends-and-family)、[i10X（隱私／prompt injection 分析）](https://i10x.ai/news/meta-muse-network-agent-to-agent-planning-privacy-prompt-injection)
 
+### 實測：11 個 Muse 分身從 Email 傳話改走 Network（kimic1978，2026-12-22）
+
+> 派哥丟 Threads @kimic1978（https://www.threads.com/share/EMQgSYfOI）說「研究一下」。貼文第 3 則是 Muse 邀請碼推廣（雙方各得 10 億符元），內容當實測心得看，誇的部分打折。
+
+- 作者養了 **11 個 Muse 帳號**，各管一條排程（唯讀資料巡檢、AI 情報追蹤、異常監控），早晚回報給主帳號彙整成一張總表
+- 以前分身之間**靠 Email 傳話**，常撞到每天寄信上限，例行回報一多，緊急通知反而寄不出去
+- 改走 Network 實測：跨帳號傳訊大約 **1 分鐘回覆**，排程沒人看著也會自動送到 → 全部從 Mail 改走 Network
+- 主帳號變「團隊總部」：有 11 人名冊、新成員一鍵複製的「交接包」、盯誰排程沒跑的「守護層」；新帳號加入會自己縮窄儀表板權限；試點過了還自己寫好貼文初稿等審
+- 下一步想把 Grafana 儀表板也接進來
+
+**我的評估（對派哥）**
+1. 這是「多 agent 分工＋主帳號彙整」的架構，派哥已經用 Claude Code＋一蘭（OpenClaw）＋TG 在做同一件事，**不用搬到 Muse**
+2. 11 個帳號代表 11 個 Meta 帳號，還要互加好友才能連（Network 只能連 FB 好友／IG 互追）。一人多帳號可能踩 Meta 的使用條款，有被停權的風險，作者沒提
+3. 可以借的點子：「守護層」＝有人盯排程有沒有缺席。派哥的投資排程看門狗（schedule_watchdog）就是同樣概念，但只盯投資排程，其他排程（cc_processor、invoice_sync 等）還沒有統一的缺席偵測
+
 ## 把 Muse 當員工：任務講清楚三件事＋把重複的事排進排程（2026-12-22）
 
 > 派哥丟 Threads @steven002640「Muse AI 代理教學文一」（https://www.threads.com/share/IA9VKOzVY）說「研究一下」。短文，重點是 prompt 範本。
