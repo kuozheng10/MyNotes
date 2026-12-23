@@ -98,3 +98,4 @@ source: "[FB 清流君（2026-12-06）](https://www.facebook.com/photo.php?fbid=
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]]：4% 法則台股回測（報酬順序風險的反面：提領期遇到先壞後好就慘）
 - [[howard-marks-long-term-investing-survive-bad-years]]：撐過壞年頭
 - [[qingliujun-1997-fixed-withdrawal-sequence-risk-2026-12]]：同作者、同期間的提領期回測（固定提領，報酬順序風險）
+- [[daren-631-vs-leveraged-etf-concentration-risk]]：大仁哥 EP21 談 VT 全球分散的心理風險（看得見的機會成本、社交比較），跟這篇台股＋全球各半回測互補
