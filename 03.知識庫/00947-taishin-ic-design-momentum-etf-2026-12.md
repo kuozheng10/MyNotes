@@ -100,3 +100,4 @@ source: Claude 研究（Gemini 網搜 + WebSearch 交叉比對）
 - [[00631l-not-suitable-long-term-prospectus]] — 正二不適合長期持有（科技曝險疊加要一起看）
 - [[00631l-crash-pledge-add-strategy-2026-11]] — 正二崩盤加碼策略
 - [[aliang-three-swords-leveraged-etf-strategy]] — 槓桿 ETF 策略
+- [[00875-cathay-cybersecurity-etf-2026-12]] — 同期研究的另一檔主題型 ETF（全球資安，不配息）
