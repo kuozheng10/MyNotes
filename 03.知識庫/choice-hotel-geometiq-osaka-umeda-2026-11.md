@@ -44,3 +44,4 @@ category: 知識庫
 - [[hotel-membership-matching-guide-2026-05]] — Choice 白金會籍匹配
 - [[hilton-3-cards-conrad-osaka-8-nights-2026-09]] — 大阪康萊德（希爾頓點數）
 - [[citi-thankyou-eva-air-2026-07]] — 2027 日本商務艙（長榮）
+- [[sugata-hotel-osaka-shinsaibashi-marriott-2026-12]] — 大阪心齋橋菅田飯店（Series by Marriott），一人一晚約 NT$1,310
