@@ -55,7 +55,7 @@ category: 知識庫
 - 截止前已加行事曆＋Notion 提醒
 
 ## 相關筆記
-- [[alaska-mileageplan-starlux-redemption]] — Alaska 哩程兌星宇攻略（費率、stopover）
+- [[alaska-mileageplan-starlux-redemption]] — Alaska 哩程兌星宇攻略（費率、stopover）；含 2027 農曆年大阪來回 25,000 哩即期實例
 - [[alaska-mileageplan-malaysia-kul-stopover-2026-08]] — 阿拉斯加哩程換馬航＋吉隆坡停留
 - [[bofa-atmos-rewards-summit-card-2026-08]] — Atmos（阿拉斯加）聯名卡
 - [[mileage-award-value-per-mile-2026-10]] — 每哩價值怎麼算
