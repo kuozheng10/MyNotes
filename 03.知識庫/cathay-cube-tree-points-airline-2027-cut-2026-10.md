@@ -183,6 +183,7 @@ category: 知識庫
 - 貼文附「台灣信用卡轉點航空列表」比較表：匯豐旅人 1:1 涵蓋最多家；中信、華南、星展、玉山、樂天、凱基也都列了比例
 
 ## 相關筆記
+- [[taishin-richart-vs-cathay-cube-japan-2027-2026-12]] — 2027 旅日 PK：台新玩旅刷 3.3% 幾乎全面贏 CUBE 趣旅行
 
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 滙豐旅人可直轉的航空（被刪的那幾家多數這裡有）
 - [[taiwan-mileage-credit-card-combo-2026-08]] — 台灣哩程卡組合
