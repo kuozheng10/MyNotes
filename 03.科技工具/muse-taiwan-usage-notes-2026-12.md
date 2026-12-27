@@ -27,6 +27,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 實例：Muse 空間做完整記帳本的 prompt 架構（Sancia，2026-12-20）
 - 新功能：Muse Network，agent 跟 agent 互相協調行程（2026-12-21 上線）
 - 教學：任務委派三要素＋排程範本（steven002640，2026-12-22）
+- 找靈感：3 個 Muse 案例網站（非官方，2026-12-27）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -445,6 +446,20 @@ related: meta-muse-free-ai-agent-2026-09
 - 留言區有人貼「Muse 大軍代碼」，來路不明，不要亂加
 
 **對派哥**：派哥台卡很多，選卡工具這個概念有用 → 已寫 spec（MyClaude 選卡工具 spec），待派哥決定平台。
+
+## 去哪找別人的 Muse 用法：3 個案例網站（2026-12-27）
+
+> 來源：[Threads @xiaoxiaobai.ai](https://www.threads.com/@xiaoxiaobai.ai/post/DhaaOb_CdPw)。貼文本身沒內容，網址放在置頂留言。
+
+裝好 Muse 不知道要叫它做什麼，就去看別人做了什麼，喜歡的照著改。
+
+| 網站 | 特色 |
+|---|---|
+| muse.atmarketing.tw | 台灣人的案例，中文 |
+| shipwithmuse.live | 案例最多，英文 |
+| musewins.dev | 各國案例，可選繁體中文 |
+
+⚠️ 三個都**不是 Meta 官方網站**，作者也提醒只看就好，**不要在上面輸入帳號密碼**。我沒有逐一點進去驗證內容。
 
 ## 相關筆記
 
