@@ -80,6 +80,7 @@ bonvoy.program.cn@marriott.com
 - 淘寶VIP88八晚金卡挑戰（2022年疫情促銷期間的萬豪金卡挑戰方式，用淘寶「淘氣值」開通VIP88資格，可用8晚挑戰取代標準3年16晚的白金挑戰）：[原文連結](https://www.facebook.com/share/p/1D2SVYFur6/?mibextid=wwXIfr)——**注意這是2022年當時的促銷活動，現在是否還有效未經查證，不要直接當現行規則使用**
 
 ## 相關筆記
+- [[marriott-platinum-2026-hotel-reviews-taiwan-asia-2026-12]] — 白金會員 2026 實住心得：台灣＋日韓越推薦/踩雷、升等與酒廊評比
 
 - [[marriott-jal-status-match-2026-07]] — 萬豪×日航會籍互相配對合作
 - [[marriott-bonvoy-dynamic-pricing-category-2026-09]] — 萬豪Category分級制廢除後的動態計價機制、查價技巧、FNA/住五付四省分招式
