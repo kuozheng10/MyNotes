@@ -60,6 +60,8 @@ source: "[FB 股魚（2026-12-08）](https://www.facebook.com/photo.php?fbid=163
 
 ## 相關筆記
 
+- [[00878-2026-dividend-up-88pct-5yr-review-2026-12]] — 00878 2026 配息年增 88.7%、五年含息報酬與填息紀錄（注意配息多來自資本利得）
+
 - [[00919-defensive-drawdown-dividend-2026-12]]：股海老牛：00919 這波只跌 9.7%
 - [[etf-dividend-income-tax-54c-combined-vs-separate-2026-12]]：ETF 配息只有一部分是 54C 股利
 - [[high-dividend-etf-10k-monthly-capital-2026-12]]：月領 1 萬要多少本金
