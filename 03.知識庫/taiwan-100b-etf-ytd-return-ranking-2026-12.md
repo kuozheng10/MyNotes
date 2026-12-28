@@ -55,3 +55,4 @@ source: "[Threads @rich_bull_bear 金融多頭熊](https://www.threads.com/@rich
 - [[high-dividend-etf-10k-monthly-capital-2026-12]]：高股息 ETF 月領 1 萬要多少本金（00918、00878、0056 都在這張表）
 - [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：每月現金流 ETF 組合
 - [[daren-631-vs-leveraged-etf-concentration-risk]]：0050／槓桿 ETF 的集中度風險
+- [[00918-vs-00927-dividend-fill-2026-review-2026-12]]：00918 vs 00927 年終 PK，下半年兩次除息都還沒填息

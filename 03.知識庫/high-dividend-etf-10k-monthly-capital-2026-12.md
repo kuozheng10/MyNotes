@@ -112,3 +112,4 @@ source: "[Threads @yourstockbuddy 存股的陪跑者](https://www.threads.com/@y
 2. 配息不等於總報酬：[[high-dividend-etf-4yr-payback-ranking-00918-2026-12]] 近四年回本率 00878 約 50%、00918 約 82%
 3. [[monthly-cashflow-etf-00406a-00929-00934-2026-12]] 批評過 0056＋00878＋00919 成分股重疊太高，可以對照
 
+- [[00918-vs-00927-dividend-fill-2026-review-2026-12]]：00918 vs 00927 年終 PK，下半年兩次除息都還沒填息

@@ -59,3 +59,4 @@ source: "[FB 存股輕鬆學（曉姿，2026-12-27）](https://www.facebook.com/
 - [[high-dividend-etf-10k-monthly-capital-2026-12]] — 月領 1 萬要多少本金
 - [[etf-dividend-income-tax-54c-combined-vs-separate-2026-12]] — ETF 配息稅務：合併 vs 分離課稅
 - [[taiwan-100b-etf-ytd-return-ranking-2026-12]] — 千億 ETF 年度報酬排行
+- [[00918-vs-00927-dividend-fill-2026-review-2026-12]]：00918 vs 00927 年終 PK，下半年兩次除息都還沒填息

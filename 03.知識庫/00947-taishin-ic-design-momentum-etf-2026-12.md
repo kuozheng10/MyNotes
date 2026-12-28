@@ -101,3 +101,4 @@ source: Claude 研究（Gemini 網搜 + WebSearch 交叉比對）
 - [[00631l-crash-pledge-add-strategy-2026-11]] — 正二崩盤加碼策略
 - [[aliang-three-swords-leveraged-etf-strategy]] — 槓桿 ETF 策略
 - [[00875-cathay-cybersecurity-etf-2026-12]] — 同期研究的另一檔主題型 ETF（全球資安，不配息）
+- [[00918-vs-00927-dividend-fill-2026-review-2026-12]]：00918 vs 00927 年終 PK，下半年兩次除息都還沒填息

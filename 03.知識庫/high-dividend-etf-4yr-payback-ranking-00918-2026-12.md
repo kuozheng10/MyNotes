@@ -67,3 +67,4 @@ source: "[FB 股魚（2026-12-08）](https://www.facebook.com/photo.php?fbid=163
 - [[high-dividend-etf-10k-monthly-capital-2026-12]]：月領 1 萬要多少本金
 - [[monthly-cashflow-etf-00406a-00929-00934-2026-12]]：每月現金流 ETF 組合
 - [[taiwan-100b-etf-ytd-return-ranking-2026-12]]：千億級 ETF 報酬排名
+- [[00918-vs-00927-dividend-fill-2026-review-2026-12]]：00918 vs 00927 年終 PK，下半年兩次除息都還沒填息
