@@ -54,3 +54,4 @@ npx skills add xikhar/papercraft
 - [[html-anything-agentic-html-editor-2026-08]] — AI 做 HTML 頁面
 - [[replica-skill-clone-any-app-2026-12]] — 另一個網頁相關 skill
 - [[higgsfield-mcp-claude-video-gen-2026-07]] — Claude 生影片
+- [[lemo-opuscar-claude-code-animation-skill-2026-12]] — Claude Code 純寫程式做動畫短片，99 種風格

@@ -51,3 +51,4 @@ Veo 3.1 API單次生成最長只有8秒，`duration_seconds`參數超過8會直�
 
 ## 相關筆記
 - [[gen-image-web]] — 另一套省Codex額度的生圖方案，跟這篇同樣是「聊天介面直接生成」的思路
+- [[lemo-opuscar-claude-code-animation-skill-2026-12]] — Claude Code 純寫程式做動畫短片，99 種風格
