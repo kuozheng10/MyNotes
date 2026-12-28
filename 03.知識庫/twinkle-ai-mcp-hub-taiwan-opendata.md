@@ -82,3 +82,4 @@ Bearer token → 任何 MCP client 都能用
 - [[anthropic-mcp-production-patterns]] — MCP 生產部署模式
 - [[public-api-curation-taiwan]] — 台灣常用 Public API 清單
 - [[openclaw-hermes-collaboration]] — OpenClaw + Hermes 協作架構
+- [[muse-taiwan-usage-notes-2026-12]] — 直接申請 TDX＋氣象署免費金鑰給 Muse 查停車位、天氣

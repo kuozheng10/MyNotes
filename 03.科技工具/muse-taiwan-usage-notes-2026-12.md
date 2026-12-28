@@ -28,6 +28,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 新功能：Muse Network，agent 跟 agent 互相協調行程（2026-12-21 上線）
 - 教學：任務委派三要素＋排程範本（steven002640，2026-12-22）
 - 找靈感：3 個 Muse 案例網站（非官方，2026-12-27）
+- 串接：給 Muse 兩把免費官方 API 金鑰，查停車位、公車、天氣（2026-12-28）
 
 ## ChatGPT「Dot」在台灣開放了（2026-12-09）
 
@@ -461,6 +462,31 @@ related: meta-muse-free-ai-agent-2026-09
 
 ⚠️ 三個都**不是 Meta 官方網站**，作者也提醒只看就好，**不要在上面輸入帳號密碼**。我沒有逐一點進去驗證內容。
 
+## 給 Muse 兩把免費官方金鑰：TDX＋中央氣象署（2026-12-28）
+
+> 來源：[Threads @lintainhao0724](https://www.threads.com/@lintainhao0724/post/DhfPC24jKIN)。短文＋一張實查截圖，文中附作者的 Muse 邀請碼。
+
+Muse 查不到即時資料時，申請官方 API 金鑰給它，讓它直接查官方數據。
+
+| API | 能查什麼 | 申請網址 |
+|---|---|---|
+| TDX（交通部） | 停車場即時空位、公車到站、國道路況 | tdx.transportdata.tw |
+| 中央氣象署 | 鄉鎮級天氣預報 | opendata.cwa.gov.tw |
+
+- 作者 12/28 14:23 實查：台中 LaLaport 北館剩 3,046／4,301 位、勤美誠品剩 826／986 位；台北多雲 18–20°C、降雨機率 10%
+- **做法**：註冊拿金鑰 → 交給 Muse → 說「用這個查停車場空位」，它會自己寫程式呼叫
+- 不會做：把貼文丟給 Muse，請它一步一步教
+- 留言有人的 Muse 說 TDX 不能串，作者說通常是還沒拿到金鑰或不知道怎麼用
+- 作者說兩把都沒綁信用卡，額度用完只是不能呼叫、不會扣錢；懷疑外流就回官網重新產生
+
+⚠️ 我查到的補充：
+1. 作者說「不用審核」，但查到的 TDX 資料寫**要驗證 email＋管理員審核**才能登入，可能要等一下
+2. TDX 每把金鑰的呼叫上限**看訂閱方案**（2024-04-29 起），免費方案額度我沒查到，看官網「訂閱收費」頁
+3. TDX 給的是 Client Id＋Client Secret 一組，要先換 Access Token 才能查；氣象署是一串 `CWA-` 開頭的授權碼
+4. 金鑰等於交給 Meta 的服務保管，只給這種免費、可重發的金鑰，別比照辦理給有綁付款的
+
+**對派哥**：出門前問停車位和會不會下雨很實用。Claude Code 這邊也能用同一組金鑰（放 `~/.claude/env.sh`）；另見 [[twinkle-ai-mcp-hub-taiwan-opendata]]，一支 token 查政府開放資料。
+
 ## 相關筆記
 
 - [[meta-muse-free-ai-agent-2026-09]] — Muse 產品介紹（9 月美國上線）、費用、跨區註冊、哩程票/信用卡退額用法
@@ -469,3 +495,4 @@ related: meta-muse-free-ai-agent-2026-09
 - [[virgin-atlantic-buy-points-china-airlines-phone-booking-2026-12]] — 要打英文電話開票的案例，有人說 Muse 能代打（未證實）
 - [[muse-seats-aero-award-monitor-2026-12]] — Muse＋Seats.aero API 每小時監控哩程票，官網核實三件事才通知
 - [[muse-video-2-guide-2026-12]] — Muse Video 2 影片生成攻略
+- [[twinkle-ai-mcp-hub-taiwan-opendata]] — 台灣政府開放資料 MCP，跟 TDX／氣象署金鑰那段同用途
