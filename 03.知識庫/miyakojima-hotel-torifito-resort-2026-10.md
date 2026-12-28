@@ -49,6 +49,16 @@ category: 知識庫
 - 愛玩水的很適合；不玩水也可以純放鬆
 - 影片內容主要是海景畫面，貼文本身沒有行程、價格細節
 
+## 補充：親子入住心得（2026-12）
+
+> 來源：[Threads @wulalahahahahaha](https://www.threads.com/@wulalahahahahaha/post/DhegdYXlLze)，2 大 1 小住 3 晚，她說「很喜歡」。
+
+- 訂**豪華家庭房**，房間在一樓，**陽台直通游泳池**
+- 停車費**一天 500 日圓**，入住時收
+- 早餐每天換主題：海鮮丼、塔可、小漢堡
+- 她說最近的全家要開車去，飯店周圍晚上偏暗
+- 完整行程在 [[miyakojima-travel-guide-first-timer-2026-11]]
+
 ## 相關筆記
 
 - [[okinawa-onna-blisstia-suites-resort-2026-10]] — 沖繩本島恩納新飯店
