@@ -99,3 +99,4 @@ source: "[FB 清流君（2026-12-06）](https://www.facebook.com/photo.php?fbid=
 - [[howard-marks-long-term-investing-survive-bad-years]]：撐過壞年頭
 - [[qingliujun-1997-fixed-withdrawal-sequence-risk-2026-12]]：同作者、同期間的提領期回測（固定提領，報酬順序風險）
 - [[daren-631-vs-leveraged-etf-concentration-risk]]：大仁哥 EP21 談 VT 全球分散的心理風險（看得見的機會成本、社交比較），跟這篇台股＋全球各半回測互補
+- [[qingliujun-sideways-5yr-dca-sequence-2026-12]]：同作者，台股盤整 5 年的定期定額回測（累積期報酬順序）

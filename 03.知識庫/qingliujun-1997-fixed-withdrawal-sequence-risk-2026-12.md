@@ -107,3 +107,4 @@ source: "[FB 清流君【退休超級乾貨文②】（2026-12）](https://www.f
 - [[4pct-rule-taiwan-stock-287-months-backtest-2026-11]] — 4% 法則台股 287 個退休月回測
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 預留 3 年生活費的另一種緩衝法
 - [[taiwan-stock-20pct-drawdown-backtest-1967-2026]] — 台股跌 20% 回測
+- [[qingliujun-sideways-5yr-dca-sequence-2026-12]] — 同作者，累積期的報酬順序（盤整 5 年回測，先跌反而好）
