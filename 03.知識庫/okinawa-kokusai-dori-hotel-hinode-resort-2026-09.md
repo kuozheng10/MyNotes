@@ -96,3 +96,4 @@ category: 知識庫
 
 - [[kawaguchiko-the-garden-fuji-view-apartment-hotel-2026-10]] — 同一位作者推薦的河口湖富士山景公寓式旅館
 - [[jta-okinawa-cheap-flight-deal-2026-12]] — 台北⇄沖繩特價機票(JTA，2026/12出發)，同行程規劃可搭配
+- [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）

@@ -76,3 +76,4 @@ category: 知識庫
   - [[okinawa-onna-blisstia-suites-resort-2026-10]]：恩納村，中部
   - [[okinawa-kokusai-dori-hotel-hinode-resort-2026-09]]：那霸國際通，適合排在行程後段
 - 機票可參考 [[jta-okinawa-cheap-flight-deal-2026-12]]
+- [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）

@@ -51,3 +51,4 @@ category: 知識庫
 - [[okinawa-onna-blisstia-suites-resort-2026-10]] — 恩納中部新飯店
 - [[okinawa-nakijin-tabinoteitaku-villa-2026-10]] — 北部今歸仁獨棟
 - [[jta-okinawa-cheap-flight-deal-2026-12]] — 台北⇄沖繩特價機票
+- [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）

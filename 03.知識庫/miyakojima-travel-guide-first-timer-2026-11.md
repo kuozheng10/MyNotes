@@ -80,3 +80,4 @@ category: 知識庫
 - [[alaska-mileageplan-starlux-redemption]] — 星宇飛宮古島（下地島）＋Alaska 點數兌換
 - [[alaska-atmos-buy-miles-promo-2026-12]] — 阿拉斯加買點特賣（到 12/10），可換星宇
 - [[okinawa-onna-blisstia-suites-resort-2026-10]] — 沖繩本島恩納飯店
+- [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）

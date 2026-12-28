@@ -67,3 +67,4 @@ category: 知識庫
 - [[jta-okinawa-cheap-flight-deal-2026-12]] — JTA 台北-沖繩特價機票
 
 - 同樣在北部、樓下有商場的海景公寓飯店：[[okinawa-motobu-ala-mahaina-condo-hotel-2026-12]]（本部町，近美麗海水族館，有無邊際泳池+大浴場）
+- [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）
