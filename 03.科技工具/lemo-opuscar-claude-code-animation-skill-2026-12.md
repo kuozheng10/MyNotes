@@ -62,7 +62,14 @@ claude plugin install lemo-opuscar@lemolab
 - 不適合：要真人實景感的影片 → 用 Veo（`veo-video-gen` skill）或 [[muse-video-2-guide-2026-12]]
 - 跟 [[papercraft-agent-skill-pop-up-3d-2026-12]] 比：papercraft 只有立體紙雕一種風格但能互動；這套風格多、有旁白配樂，只輸出影片
 - **建議**：先看畫廊，真的有想做的片再裝；第一支先做 10～15 秒，看吃多少額度再決定要不要做長的
-- 還沒安裝，也沒實測；第三方外掛會在本機跑安裝腳本
+
+## 實測（2026-12-29，已安裝）
+
+- 做了一支 11.5 秒直式「小兔子找月亮」（蠟筆繪本風、中文旁白、自動配樂），放在本機 `~/lemo-films/bunny-moon/`
+- 算圖很快：整支重算約 30 秒；花時間的是下載和寫程式
+- **安裝坑 1**：`marketplace add lemomo-ai/lemo-opuscar` 走 SSH 失敗，改用 `https://github.com/lemomo-ai/lemo-opuscar.git`
+- **安裝坑 2**：repo 大，預設 120 秒逾時，要加 `CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS=900000`
+- 台灣口音旁白用 `zh-TW-HsiaoChenNeural`，繁中手寫字型用 Iansui（芫荽，OFL）
 
 ## 相關筆記
 
