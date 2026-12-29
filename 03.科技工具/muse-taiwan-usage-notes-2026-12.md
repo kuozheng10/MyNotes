@@ -582,3 +582,4 @@ Muse 查不到即時資料時，申請官方 API 金鑰給它，讓它直接查�
 - [[muse-video-2-guide-2026-12]] — Muse Video 2 影片生成攻略
 - [[twinkle-ai-mcp-hub-taiwan-opendata]] — 台灣政府開放資料 MCP，跟 TDX／氣象署金鑰那段同用途
 - [[japan-tax-refund-new-system-4-platforms-2026-12]] — 日本退稅新制，搭配購物清單工具
+- [[muse-prompt-library-2026-12]] — Muse 提示詞庫，整段複製就能用

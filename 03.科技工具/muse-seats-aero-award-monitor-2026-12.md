@@ -83,3 +83,4 @@ Seats.aero 顯示的哩程不一定準（可能實際要更多哩，或是商務
 - [[seats-aero-chrome-extension-2026-07]] — Seats.aero Chrome 擴充
 - [[roame-eva-mile-ticket-tool-2026-08]] — 長榮哩程票查詢工具
 - [[gemini-tasks-weekly-flight-search-cathay-status-2026-11]] — Gemini Tasks 每週自動查機票（同樣是 AI 排程查票）
+- [[muse-prompt-library-2026-12]] — Muse 提示詞庫，整段複製就能用

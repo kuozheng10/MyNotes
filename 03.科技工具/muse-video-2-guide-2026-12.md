@@ -140,3 +140,4 @@ Kling 4.5 Preview 還沒上排行榜，誰比較強未知。
 - [[muse-seats-aero-award-monitor-2026-12]]
 - [[higgsfield-mcp-claude-video-gen-2026-07]]
 - [[lemo-opuscar-claude-code-animation-skill-2026-12]] — Claude Code 純寫程式做動畫短片，99 種風格
+- [[muse-prompt-library-2026-12]] — Muse 提示詞庫，整段複製就能用
