@@ -142,3 +142,4 @@ Kling 4.5 Preview 還沒上排行榜，誰比較強未知。
 - [[lemo-opuscar-claude-code-animation-skill-2026-12]] — Claude Code 純寫程式做動畫短片，99 種風格
 - [[muse-prompt-library-2026-12]] — Muse 提示詞庫，整段複製就能用
 - [[claude-code-video-editing-4-steps-2026-12]] — 用 Claude Code 剪自己拍的影片
+- [[ai-pose-gallery-character-reference-2026-12]] — 挑人物、衣服、姿勢，自動組好生圖提示詞的網站

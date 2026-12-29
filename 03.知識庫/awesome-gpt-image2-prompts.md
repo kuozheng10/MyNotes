@@ -83,3 +83,7 @@ GitHub: https://github.com/freestylefly/awesome-gpt-image-2（1.7k ★）
 
 不建議。這是靜態資源庫，直接查 GitHub 或 MyNotes 即可，不需要包成 skill。
 若之後有大量圖像生成需求，再考慮做一個「圖像 prompt 快速查詢 skill」。
+
+## 相關筆記
+
+- [[ai-pose-gallery-character-reference-2026-12]] — 挑人物、衣服、姿勢，自動組好生圖提示詞的網站

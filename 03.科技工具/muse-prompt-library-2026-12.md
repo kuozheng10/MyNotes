@@ -154,3 +154,4 @@ category: 科技工具
 - [[muse-video-2-guide-2026-12]] — 影片攻略與提示詞
 - [[muse-seats-aero-award-monitor-2026-12]] — 哩程票監控
 - [[meta-muse-free-ai-agent-2026-09]] — Muse 產品介紹
+- [[ai-pose-gallery-character-reference-2026-12]] — 挑人物、衣服、姿勢，自動組好生圖提示詞的網站
