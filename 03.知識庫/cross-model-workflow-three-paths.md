@@ -148,3 +148,4 @@ Claude Code 用 web search 當 harness，驗證兩邊的「左右互搏」結果
 - [[codex-hooks-event-trigger]] — Codex hooks 事件觸發
 - [[three-provider-ai-routing-strategy]] — 三家 AI 路由策略
 - [[claude-code-setup-plugin-official]] — Claude Code plugin 設定
+- [[obsidian-ai-agent-skills-guide]] — 用 Obsidian 讓不同 AI 共用記憶（官方 Connectors）
