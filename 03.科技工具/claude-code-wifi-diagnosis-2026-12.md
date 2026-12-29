@@ -40,3 +40,4 @@ category: 科技工具
 ## 相關筆記
 - [[local-agent-mcp-strategy-2026-08]] — 讓本機 agent 碰系統設定的界線
 - [[ai-agent-onboarding-hooks-permissions-claudemd-2026-07]] — agent 權限管理
+- [[cleanyourtv-android-tv-debloat-2026-12]] — 用 Claude 清掉 Android TV 廣告
