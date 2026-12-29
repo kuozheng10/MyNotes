@@ -302,6 +302,7 @@ category: 知識庫
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 滙豐旅人可直轉的航空（被刪的那幾家多數這裡有）
 - [[taiwan-mileage-credit-card-combo-2026-08]] — 台灣哩程卡組合
 - [[alaska-mileageplan-starlux-redemption]] — EY 兌星宇（原本靠 CUBE 小樹點累積）
+- [[starlux-cosmile-first-class-2026-attack-guide]] — 星宇頭等用 EY 開還是自家開：EY 便宜但少接送跟快速通關
 - [[mileage-award-value-per-mile-2026-10]] — 每哩價值估算
 - [[rove-miles-flexible-points-platform-2026-11]] — Rove Miles 也能 1:1 轉 Asia Miles（訂房／網購累積）
 
