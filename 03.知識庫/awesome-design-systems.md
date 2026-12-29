@@ -49,3 +49,4 @@ source: https://github.com/alexpate/awesome-design-systems
 - [[ui-ux-pro-max-skill]] — UI/UX 進階技巧
 - [[web-design-guidelines-skill]] — 網頁設計規範
 - [[awesome-design-md]] — 設計資源收藏
+- [[app-ui-style-references-2026-12]] — 派哥喜歡的手機 App 風格（手帳貼紙風）
