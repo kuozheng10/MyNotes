@@ -36,6 +36,7 @@ category: 知識庫
 
 ## 相關筆記
 
+- [[hotel-the-leben-osaka-shinsaibashi-2026-12]] — 同一區的大房間飯店（30㎡ 起，適合一家三口）
 - [[choice-hotel-geometiq-osaka-umeda-2026-11]] — 大阪梅田 GEOMETIQ（Choice 點數）
 - [[hilton-3-cards-conrad-osaka-8-nights-2026-09]] — 大阪康萊德（希爾頓點數）
 - [[marriott-award-stay-tips-2026-08]] — 萬豪點數房技巧
