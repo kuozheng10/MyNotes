@@ -100,3 +100,4 @@ claude plugin install lemo-opuscar@lemolab
 - [[papercraft-agent-skill-pop-up-3d-2026-12]] — 立體紙雕風格 skill
 - [[higgsfield-mcp-claude-video-gen-2026-07]] — Claude 接影片生成模型
 - [[muse-video-2-guide-2026-12]] — Muse Video 2 影片生成
+- [[claude-code-video-editing-4-steps-2026-12]] — 用 Claude Code 剪自己拍的影片
