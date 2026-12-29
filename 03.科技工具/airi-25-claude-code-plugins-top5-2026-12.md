@@ -57,3 +57,5 @@ date: 2026-12-07
 - [[claude-code-setup-plugin-2026-06]]：Anthropic 官方 setup plugin
 - [[emil-kowalski-design-eng-skills-2026-07]]：已在用的設計 skill
 - [[agent-skill-eval-best-practices-2026-07]]：裝 skill 前怎麼評估
+- [[claude-ui-design-5-tools-2026-12]] — Astryx、Hallmark 等 5 個設計工具
+- [[ecc-everything-claude-code-2026-12]] — ECC 329 個技能大禮包，先不裝

@@ -49,3 +49,4 @@ Ponytail 在 AI agent 運行時提醒它：**不寫程式碼是最容易維護�
 - [[ai-engineering-evolution]] — AI 工程演進，過度設計是常見陷阱
 
 - [[airi-25-claude-code-plugins-top5-2026-12]] — 「25 個 Claude Code 外掛」前 5 名（含 Google Elephant-Goldfish、Unslop、Agent Reach）
+- [[ecc-everything-claude-code-2026-12]] — ECC 329 個技能大禮包，先不裝

@@ -45,3 +45,4 @@ Anthropic 官方推出的 Claude Code 外掛，協助個人化設定工作流程
 → [[eli5-plugin-marketplace-2026-08]] — 官方 plugin community marketplace 成形，`claude plugin marketplace` 逛社群 skill
 
 - [[airi-25-claude-code-plugins-top5-2026-12]] — 「25 個 Claude Code 外掛」前 5 名（含 Google Elephant-Goldfish、Unslop、Agent Reach）
+- [[ecc-everything-claude-code-2026-12]] — ECC 329 個技能大禮包，先不裝

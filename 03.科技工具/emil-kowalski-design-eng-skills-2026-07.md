@@ -55,3 +55,4 @@ npx skills@latest add emilkowalski/skills
 ## 相關筆記
 
 - [[eli5-plugin-marketplace-2026-08]] — Skills 生態演進「中期：有人把 skill 打包成模組」的代表案例，這套就是；現在進到官方 marketplace 階段
+- [[claude-ui-design-5-tools-2026-12]] — Astryx、Hallmark 等 5 個設計工具
