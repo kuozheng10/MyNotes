@@ -32,3 +32,5 @@ source: GitHub
 ## 相關連結
 
 - https://github.com/chasehuang/japan-receipt-tracker-stack
+
+- [[lazboo-expense-app-ideas-for-wallet-trip-2026-12]] — 自動記帳 App 可以借的 3 個點

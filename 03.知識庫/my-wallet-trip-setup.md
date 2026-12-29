@@ -69,3 +69,5 @@ npx vercel --prod
 - 消費可編輯 / 刪除
 - 圓餅圖（類別分布）+ 面積折線圖（每日花費）
 - Top 5 消費排行
+
+- [[lazboo-expense-app-ideas-for-wallet-trip-2026-12]] — 自動記帳 App 可以借的 3 個點
