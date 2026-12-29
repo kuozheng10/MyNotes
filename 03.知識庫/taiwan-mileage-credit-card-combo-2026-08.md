@@ -56,6 +56,40 @@ related: hsbc-traveler-card-points-redemption-tips, eva-air-mile-redemption-guid
 
 ---
 
+## 續篇：2027 四張卡看通路換卡，累積長榮（wengwillie，2026-12-29補）
+
+> 來源：[Threads wengwillie](https://www.threads.com/@wengwillie/post/DhiBkLqGNG9)。貼文＋圖卡，作者註明是個人經驗整理，以官方公告為準。
+
+**結論：不用一張卡刷到底，先看在哪裡消費再拿卡。** 指定通路 5 元一哩起，沒有加碼的才刷旅人無限卡。
+
+| 在哪裡刷 | 用哪張 | 幾元一哩（長榮） | 亞萬 |
+|---|---|---|---|
+| CUBE 生日當月指定店（10%） | CUBE | **3.80** | 3.90 |
+| 蝦皮、外送、速食 | 星展傳說對決卡 | **5**（速食可能只有 9%，約 5.56） | 同左 |
+| 日本等 7 國的餐廳 | 滙豐 Live+ | **約 8.50**（沒設滙豐自扣約 10.25） | 同左 |
+| 其他國外 | 旅人無限卡 | **10** | 同左 |
+| 餐廳、百貨、藥妝、電商、串流、AI | CUBE 3%／3.3% | 12.67／11.52 | 13／11.82 |
+| 其他國內 | 旅人無限卡 | 18 | 同左 |
+| 全聯、7-11 | CUBE 2% | 19 | 19.50 |
+
+Live+ 的 7 國：日本、新加坡、馬來西亞、越南、菲律賓、印度、斯里蘭卡。
+
+### 容易踩到的地方
+
+- **CUBE**：要當天切對方案。全聯切「全支付」，還要綁全支付或 PX Pay；7-11 切「台塑家」
+- **傳說對決卡**：要設星展自扣，每月刷約 5,555 元就封頂，超過改刷 CUBE；LINE Pay 已經沒有 10%
+- **旅人無限卡**：全聯、7-11 刷實體卡和 Apple Pay 都刷不過
+- **國外消費**：上表都沒算 1.5% 手續費
+- **期限**：CUBE、傳說對決卡到 2027/6/30；生日月、旅人卡、Live+ 目前只公告到 **2027/3/31**，4 月後要重查
+
+### 補充
+
+- 傳說對決卡封頂 5,555 元 ÷ 5 元，一個月最多約 1,111 哩，一年約 1.3 萬哩，只能當補充
+- CUBE 的數字跟 [[cathay-cube-tree-points-airline-2027-cut-2026-10]] 的 2027 新比例（380 點換 1,000 長榮哩）算出來一致
+- 留言有人說自己是星展舊戶，加辦傳說對決卡沒核卡、正在申覆
+
+---
+
 ## 相關筆記
 
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]] — 國泰 CUBE 小樹點 2027 航空兌換大砍
@@ -65,3 +99,4 @@ related: hsbc-traveler-card-points-redemption-tips, eva-air-mile-redemption-guid
 - [[china-airlines-award-chart-change-2026-09]] — 華航2026/9/16改表，開票策略與亮點航線
 - [[ctbc-china-airlines-metal-card-2026-09]] — 中信華航聯名卡三等級完整對照(鼎尊/璀璨/御璽)，補上鼎尊金屬卡的完整福利細節
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 旅人卡 16 家航空直轉依目的地選哪家，含即時/非即時到帳清單
+- [[taishin-richart-vs-cathay-cube-japan-2027-2026-12]] — 旅日刷卡：台新 Richart 跟 CUBE 比較

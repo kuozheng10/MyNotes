@@ -300,7 +300,7 @@ category: 知識庫
 - [[taishin-richart-vs-cathay-cube-japan-2027-2026-12]] — 2027 旅日 PK：台新玩旅刷 3.3% 幾乎全面贏 CUBE 趣旅行
 
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]] — 滙豐旅人可直轉的航空（被刪的那幾家多數這裡有）
-- [[taiwan-mileage-credit-card-combo-2026-08]] — 台灣哩程卡組合
+- [[taiwan-mileage-credit-card-combo-2026-08]] — 台灣哩程卡組合（2026-12-29 補：2027 四張卡看通路換卡，幾元一哩對照表）
 - [[alaska-mileageplan-starlux-redemption]] — EY 兌星宇（原本靠 CUBE 小樹點累積）
 - [[starlux-cosmile-first-class-2026-attack-guide]] — 星宇頭等用 EY 開還是自家開：EY 便宜但少接送跟快速通關
 - [[mileage-award-value-per-mile-2026-10]] — 每哩價值估算

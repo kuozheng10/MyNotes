@@ -74,3 +74,4 @@ category: 知識庫
 
 - [[cathay-cube-tree-points-airline-2027-cut-2026-10]] — 國泰小樹點 2027 換哩程縮水
 - [[baokemeng-claude-card-picker-artifact-2026-09]] — 用 Claude 做刷卡選擇工具
+- [[taiwan-mileage-credit-card-combo-2026-08]] — 2027 四張卡看通路換卡，日本餐廳用滙豐 Live+ 約 8.5 元一哩
