@@ -57,3 +57,4 @@ category: 科技工具
 - [[claude-code-video-editing-4-steps-2026-12]] — 用 Claude Code 剪自己拍的影片
 - [[muse-video-2-guide-2026-12]] — Muse 生成影片
 - [[html-anything-agentic-html-editor-2026-08]] — 之前提過 HyperFrames 的筆記
+- [[ai-video-sound-earshot-openverse-elevenlabs-2026-12]] — 讓 AI 剪片聽得見的 3 個聲音工具

@@ -102,3 +102,4 @@ claude plugin install lemo-opuscar@lemolab
 - [[muse-video-2-guide-2026-12]] — Muse Video 2 影片生成
 - [[claude-code-video-editing-4-steps-2026-12]] — 用 Claude Code 剪自己拍的影片
 - [[hyperframes-heygen-html-to-video-2026-12]] — HyperFrames：Claude 寫網頁變影片（已安裝）
+- [[ai-video-sound-earshot-openverse-elevenlabs-2026-12]] — 讓 AI 剪片聽得見的 3 個聲音工具

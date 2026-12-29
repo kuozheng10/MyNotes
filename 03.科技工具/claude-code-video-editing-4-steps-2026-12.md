@@ -61,3 +61,4 @@ category: 科技工具
 - [[muse-video-2-guide-2026-12]] — 用 Muse 直接生成影片
 - [[higgsfield-mcp-claude-video-gen-2026-07]] — Claude 串 AI 影片生成
 - [[hyperframes-heygen-html-to-video-2026-12]] — HyperFrames：Claude 寫網頁變影片（已安裝）
+- [[ai-video-sound-earshot-openverse-elevenlabs-2026-12]] — 讓 AI 剪片聽得見的 3 個聲音工具
