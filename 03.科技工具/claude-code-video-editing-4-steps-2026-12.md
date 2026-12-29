@@ -60,3 +60,4 @@ category: 科技工具
 - [[lemo-opuscar-claude-code-animation-skill-2026-12]] — 用 Claude Code 寫程式做動畫短片
 - [[muse-video-2-guide-2026-12]] — 用 Muse 直接生成影片
 - [[higgsfield-mcp-claude-video-gen-2026-07]] — Claude 串 AI 影片生成
+- [[hyperframes-heygen-html-to-video-2026-12]] — HyperFrames：Claude 寫網頁變影片（已安裝）

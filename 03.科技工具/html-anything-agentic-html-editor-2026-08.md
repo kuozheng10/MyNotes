@@ -87,3 +87,4 @@ category: AI工具
 - [[karpathy-html-output-llm-tip]] — 「LLM 直接輸出 HTML」的觀念
 - [[open-slide-codex-presentation]] — 被收進 html-anything 的 1920×1080 canvas
 - [[agent-skills-standard]] — SKILL.md 安裝與管理規範
+- [[hyperframes-heygen-html-to-video-2026-12]] — HyperFrames：Claude 寫網頁變影片（已安裝）
