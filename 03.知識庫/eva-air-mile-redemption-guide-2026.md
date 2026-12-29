@@ -193,6 +193,7 @@
 
 ## 相關筆記
 
+- [[eva-air-mile-transfer-source-limit-2027-2026-12]] — 2027/1/1 起每年收受哩程來源也限 6 人（鑽石 9 人），AE 長白升等券只能轉給持卡人
 - [[project_eva_award_tickets]] — 長榮里程票監控計畫
 - [[taiwan-mileage-credit-card-combo-2026-08]] — 台灣哩程信用卡分工策略（華航/星宇卡是不同哩程系統，不能餵長榮哩程）
 - [[hsbc-traveler-card-points-redemption-tips]] — HSBC旅人卡積分兌換最佳路徑

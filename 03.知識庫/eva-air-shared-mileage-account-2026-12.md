@@ -170,6 +170,7 @@ source: "[FB A+哩程玩家の粉絲團](https://www.facebook.com/story.php?stor
 
 ## 相關筆記
 
+- [[eva-air-mile-transfer-source-limit-2027-2026-12]] — 2027/1/1 起每年收受哩程來源也限 6 人（鑽石 9 人），AE 長白升等券只能轉給持卡人
 - [[eva-air-mile-redemption-guide-2026]]：長榮哩程兌換攻略
 - [[citi-thankyou-eva-air-2026-07]]：花旗 ThankYou 1:1 轉長榮
 - [[hsbc-traveller-direct-transfer-by-destination-2026-10]]：旅人卡直轉長榮
