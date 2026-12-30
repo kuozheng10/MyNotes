@@ -22,6 +22,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 設定大全：電腦王 10 大功能（頭像、@muse.ai 信箱、SOUL.md、匯入記憶、關訓練）
 - 應用點子：用 Muse 做 5 個小程式（比價、健身、台股、旅遊、知識庫）
 - 協作：日韓用戶 3 種接法（Muse 當經理／裝進虛擬機／Tailscale 連回家）＋ Tailscale 是什麼
+- 協作：Muse 跟 ChatGPT 共用「任務信箱」，自動派工回報（2026-12-31）
 - 串接：Muse ⇄ LINE 兩個方向（MCP 推播／webhook 橋接 muse-cli）
 - 實例：用 Muse 每天盯旅行社「清倉團」，60 個帳號篩到 7 個（2026-12-20）
 - 實例：Muse 空間做完整記帳本的 prompt 架構（Sancia，2026-12-20）
@@ -261,6 +262,34 @@ related: meta-muse-free-ai-agent-2026-09
 - 在 Muse 虛擬機裝別家工具、或包成 API 給別的程式用 → 可能違反 AI 公司服務條款
 - 權限全開又把記憶接上去 → 資安有疑慮
 - 作者自己用法：派 Muse 寫社群文案初稿，手感不錯（應該吃了很多社群訓練資料）
+
+## Muse 跟 ChatGPT 共用「任務信箱」（2026-12-31）
+
+> 來源：[Threads @jaswh.chen](https://www.threads.com/@jaswh.chen/post/DhkJXX5Caij)。派哥：「記一下，參考」。我沒實測。
+
+> 白話：兩個 AI 中間放一個信箱。Muse 把工作寫成一張單丟進去，ChatGPT 收到通知就去領、做完回報，人不用在中間複製貼上。
+
+**作者的做法**
+1. 在 Muse 那邊架一個 MCP 伺服器，提供「建立、領取、完成、提問」四類工具
+2. 用 OpenAI 的 Secure MCP Tunnel 連到 ChatGPT，不用對外開 port
+3. 在 ChatGPT 建自訂外掛，訂閱任務事件
+4. 說「指派給○○」→ Muse 開單 → ChatGPT 被喚醒、做完回報，可以接下一輪
+
+- 分工：Muse 管生活、家庭、排程、驗收；ChatGPT 管程式、查資料、挑錯；最後查核和決定還是人
+- 好處：用已付的 Plus，不另付 API 費，兩邊各留記憶；缺點是要等回覆
+- 跟「在 Muse 接 OpenAI API」不同：那個照 API 用量另外計費，也讀不到 ChatGPT 的對話和記憶
+
+**留言區值得抄的規則**
+- 每張單寫：唯一編號、要做什麼、完成條件、回報格式、做到哪、還缺什麼
+- 記領取時間，逾時沒回報就放回去；同一張不能被領兩次
+- 完成要附證據
+- 自動接力設輪數上限，超過就停下來等人
+
+**官方文件核對**
+- [Secure MCP Tunnel](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) 真的有；個人 Plus 能不能用，文件沒寫清楚，論壇有個人帳號建立失敗的回報
+- [MCP Events](https://developers.openai.com/plugins/build/mcp-events) 真的有：伺服器主動通知 ChatGPT，不是 ChatGPT 定時去查；規格還是草案，可能會改
+
+**對派哥**：先參考，不建議照做，要自己維護伺服器和通道。已經有簡單版：Muse 把草稿存到 Drive 收件匣 → 17:00 TG 通知 → 派哥說「處理 muse」才動手。人點頭那一步要留著，因為單子內容可能來自網路，自動執行會有被夾帶指令的風險。
 
 ## Muse ⇄ LINE 怎麼接：兩個方向（2026-12-16）
 
