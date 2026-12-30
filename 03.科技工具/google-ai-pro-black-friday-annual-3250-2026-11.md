@@ -66,6 +66,30 @@ category: 科技工具
 - 沒有付費方案：等 11/27 新用戶優惠
 - 切換方案前先截圖目前價格，切完確認退款信有來
 
+## 每月 US$10 Gemini API 抵免額怎麼領（2026-12-30）
+
+> 來源：[Threads @wengihong](https://www.threads.com/@wengihong/post/DhjdZebkm9k)。派哥 12-30：「記一下，可用？」
+> 官方核對：[Google 公告 2026-11-13](https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/)、[AI Studio 說明](https://ai.google.dev/gemini-api/docs/google-ai-plans)。**貼文說法大致屬實。**
+
+| 項目 | 官方說法 |
+|---|---|
+| 金額 | Pro 每月 US$10；Ultra US$40 或 US$100 |
+| 效期 | 每筆 12 個月，可累積，先扣快到期的 |
+| 誰能領 | 只有主訂閱者本人，家人不能共用 |
+| 用在哪 | 付費的 Gemini API 金鑰，AI Studio 以外的程式也可以 |
+| 綁付款 | 要。新開預付帳戶通常先儲值至少 US$5，可能更高 |
+| 預付餘額 | 要大於 0 抵免額才扣得動；歸零就暫停 |
+
+**步驟**：[AI Studio](https://aistudio.google.com/) → Claim monthly credits → 選專案和金鑰 → 設定帳單帳戶 → Redeem，保留 Auto-apply 勾選 → Select key
+
+**注意**
+- 儲值的錢 12 個月到期，基本上不退
+- 抵免額用完會扣自己的錢 → 領完到 [AI Studio Spend](https://aistudio.google.com/spend) 設每月上限
+- 自動化腳本要用**同一個帳單帳戶底下**的金鑰才扣得到
+- 建議用新的 Default Gemini Project，先不要把帳單綁到現在在用的專案，免得原本免費的用量變成計費
+
+**對派哥**：可用。訂閱在 kuo.zheng 帳號，要用同一個帳號領；腳本本來就走 Gemini API key。待確認：現在的 key 屬於哪個帳號、是不是付費專案。
+
 ## 相關筆記
 - [[gemini-subscription-colab-compute-self-host-ai-2026-10]] — Gemini 訂閱附帶 Colab 算力
 - [[gpt-claude-gemini-20usd-comparison-2026-08]] — GPT／Claude／Gemini 20 美元方案比較
