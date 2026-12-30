@@ -29,6 +29,7 @@ related: meta-muse-free-ai-agent-2026-09
 - 教學：任務委派三要素＋排程範本（steven002640，2026-12-22）
 - 找靈感：3 個 Muse 案例網站（非官方，2026-12-27）
 - 串接：給 Muse 兩把免費官方 API 金鑰，查停車位、公車、天氣（2026-12-28）
+- 串接：給 Muse 接 Google Maps 官方 MCP，免綁卡 Demo Key（2026-12-30）
 - 實例：每天傍晚找 momo 當日 9 元電子書（2026-12-28）
 - 實例：用 Muse 空間做「存股目標」進度頁（2026-12-29）
 - 實例：用 Muse 空間做「日本購物清單工具」，附可貼提示詞（2026-12-29）
@@ -489,6 +490,31 @@ Muse 查不到即時資料時，申請官方 API 金鑰給它，讓它直接查�
 4. 金鑰等於交給 Meta 的服務保管，只給這種免費、可重發的金鑰，別比照辦理給有綁付款的
 
 **對派哥**：出門前問停車位和會不會下雨很實用。Claude Code 這邊也能用同一組金鑰（放 `~/.claude/env.sh`）；另見 [[twinkle-ai-mcp-hub-taiwan-opendata]]，一支 token 查政府開放資料。
+
+## 給 Muse 接 Google Maps 官方 MCP（2026-12-30）
+
+> 來源：[Threads @shihshih921](https://www.threads.com/@shihshih921/post/DhjNGEsjvRb)（文中附作者的 Muse 邀請碼）。派哥 12-30：「我有 key 了，可幹嘛？」
+> 官方文件核對：[Maps Demo Key](https://developers.google.com/maps/demo-key)、[Maps Experience agent tools](https://developers.google.com/maps/ai/maps-experience-agent-tools)
+
+以前 AI 查附近店家是搜部落格拼湊，會過時；接上後直接查 Google Maps 的資料。
+
+**怎麼接**：跟 Muse 說「幫我接 Google Maps MCP」→ 它開安全頁面 → 金鑰貼在那裡，**不要貼聊天室**（作者的做法，我沒實測）
+- MCP 網址：`https://mapstools.googleapis.com/mcp`，金鑰放在 `X-Goog-Api-Key` 標頭
+
+**官方寫能查的**
+- 找店：營業時間、地址、電話，附地圖連結，基本版一次最多 5 家
+- 路線：開車、走路、單車、大眾運輸的距離和時間
+- 天氣 10 天、空氣品質 4 天預報
+
+**限制**
+- Demo Key 每個 API 每天 100 次，用完暫停到隔天，沒綁卡就不會扣錢；只給測試用，額度可能會改
+- 看不到使用者評論和照片
+- 沒有逐步導航；基本版的開車時間不含即時路況
+- 沿路找店、即時路況、評論重點屬於 Pro 選項；Demo Key 能不能用，官方頁面沒寫清楚
+- 不要替這把 key 綁付款帳戶，綁了就變成會計費的正式金鑰
+- 讀不到自己 Google 地圖「已儲存」的清單，這個 MCP 沒有這項工具
+
+**對派哥**：配「改天去」空間最有用，提示詞在 [[muse-prompt-library-2026-12]]。停車空位要靠上一段的 TDX，這把查不到。
 
 ## 實例：每天傍晚找 momo 當日 9 元電子書（2026-12-28）
 
