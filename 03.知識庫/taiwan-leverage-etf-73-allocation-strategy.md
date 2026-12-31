@@ -247,6 +247,7 @@ date: 2026-06-07
 
 
 ## 相關筆記
+- [[daren-podcast-ep27-exposure-cashflow-2026-12]]：大仁 EP27，正二重點是曝險控制和現金流；房貸配定期壽險
 - 跟本篇主體「退休前的轉換」章節、[[howard-marks-long-term-investing-survive-bad-years]]（長期投資存活關鍵）、[[leverage-for-the-long-run-200ma-timing-2026-09]]（200日均線濾網控風險）都是同一個「累積期衝、提領期要保守」大主題的不同切面，可以合併思考
 
 ---

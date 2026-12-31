@@ -210,3 +210,6 @@ source: 大仁哥 Facebook 貼文
 - [[qingliujun-buy-borrow-die-vs-73-2026-09]] — 買借死 vs 75/25(0050+正二) 退休提領回測，兩者只差 0.77%，重點是曝險控制
 - [[leverage-for-the-long-run-200ma-timing-2026-09]] — 同作者(大仁哥)另一篇，用200日均線濾網動態決定要不要維持槓桿部位，補上「怎麼動態控制曝險」這個維度，跟本篇「集中/槓桿/因子」的靜態配置角度互補
 - [[00631l-crash-pledge-add-strategy-2026-11]] — 社員受大仁哥「以短支短，以長支長」啟發：崩盤時質押加碼正二
+
+## 相關筆記
+- [[daren-podcast-ep27-exposure-cashflow-2026-12]]：大仁 EP27，正二重點是曝險控制和現金流；房貸配定期壽險

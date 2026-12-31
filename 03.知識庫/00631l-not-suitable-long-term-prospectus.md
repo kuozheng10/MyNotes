@@ -106,4 +106,5 @@ source: 退休研究室@substack（派哥貼文轉貼，無原始連結）
 
 ## 相關筆記
 
+- [[daren-podcast-ep27-exposure-cashflow-2026-12]]：大仁 EP27，正二重點是曝險控制和現金流；房貸配定期壽險
 - [[00947-taishin-ic-design-momentum-etf-2026-12]] — 00947 IC設計動能ETF（跟正二一起持有要注意科技曝險疊加）

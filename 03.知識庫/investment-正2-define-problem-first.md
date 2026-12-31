@@ -103,6 +103,7 @@ tags: #投資 #正2 #槓桿ETF #問題框架 #財富階梯
 
 ## 相關筆記
 
+- [[daren-podcast-ep27-exposure-cashflow-2026-12]]：大仁 EP27，正二重點是曝險控制和現金流；房貸配定期壽險
 - [[daren-631-vs-leveraged-etf-concentration-risk]] — 大仁：00631L vs 正二集中度分析
 - [[aliang-three-swords-leveraged-etf-strategy]] — 阿良：三劍合一槓桿策略
 - [[google-sheets-gas-investment-dashboard-正二]] — 正二戰情室
