@@ -40,3 +40,6 @@ source: goodarticle/2026-04-15_自建開源爬蟲省錢方案.md
 - [[full-agent-dev-ecosystem-goatwang]]
 - [[claude-code-feature-workflow]]
 - [[codex-plugin-cc]]
+
+## 相關筆記
+- [[obscura-ai-agent-browser-muse-2027-01]]：Obscura，給 AI 用的輕量瀏覽器

@@ -22,6 +22,7 @@ category: 科技工具
 | 我的月曆：立體感月曆＋iPhone 桌面小工具 | 空間＋小工具 | 未實測，看截圖重寫 | 本頁下方 |
 | 日本購物清單工具 | 空間 | 未實測，看影片重寫 | [[muse-taiwan-usage-notes-2026-12]] |
 | 魔法聖誕短片，可換節日 | 圖片＋影片 | 未實測，看影片重寫 | [[muse-video-2-guide-2026-12]] |
+| 裝 Obscura：讀公開網頁快一點 | 安裝＋使用規則 | 未實測 | [[obscura-ai-agent-browser-muse-2027-01]] |
 | 每天找 momo 9 元電子書 | 排程 | 作者原文 | [[muse-taiwan-usage-notes-2026-12]] |
 | 每小時監控哩程票 | 排程 | 照作者重點改寫，要自己的 Seats.aero key | [[muse-seats-aero-award-monitor-2026-12]] |
 
