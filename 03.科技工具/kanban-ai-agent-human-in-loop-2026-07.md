@@ -57,6 +57,7 @@ related: scrum-ai-code-review-responsibility-2026-07, team-of-teams-ai-coding-le
 
 ## 相關筆記
 
+- [[claude-whiteboard-workflow-2027-01]]：Claude 白板，先畫流程、做完一格塗滿一格
 - [[kanban-maturity-model-2026-07]] — 同作者「敏捷三叔公」，談組織該在哪個成熟度導入哪些 Kanban 實務（KMM 七級）；本篇的「看板+MCP+In Review 閘門」是偏 ML2-ML3 的具體技術做法，KMM 那篇是先判斷自己在哪一級的前置診斷
 - [[scrum-ai-code-review-responsibility-2026-07]] — 同作者「敏捷三叔公」，談 AI coding 時代責任邊界退化的問題，此篇的 In Review 閘門可視為對那個問題的具體解法之一
 - [[team-of-teams-ai-coding-less-2026-07]] — 同作者，談協調落後於產出速度，此篇的看板正是補協調缺口的工具

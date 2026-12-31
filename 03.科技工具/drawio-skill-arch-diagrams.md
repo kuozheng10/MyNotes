@@ -81,3 +81,6 @@ git clone https://github.com/Agents365-ai/drawio-skill.git ~/.claude/skills/draw
 ## 相關
 
 - [[codex-builtin-chart-skill-45-types-2026-09]] — Codex 內建圖表 skill（45 種），不用裝 draw.io，AI 直接吐 HTML/SVG/mermaid；要正式 .drawio 檔才用這個 drawio-skill
+
+## 相關筆記
+- [[claude-whiteboard-workflow-2027-01]]：Claude 白板，先畫流程、做完一格塗滿一格
