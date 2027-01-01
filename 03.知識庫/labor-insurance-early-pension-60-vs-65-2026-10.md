@@ -90,5 +90,6 @@ created: 2026-10-19
 
 ## 相關筆記
 
+- [[qqqi-monthly-income-retirement-2027-01]] — QQQI 月配當退休金：500 萬月領 3.5 萬的代價，附 QQQ 對照
 - [[qingliujun-gk-dynamic-withdrawal-0050-2026-09]] — 退休後怎麼從 0050 提領（GK 動態提領法），勞保只是輔助，主要現金流靠這類自建退休金
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 三年金庫退休提領策略，自建退休金現金流的另一種做法

@@ -81,6 +81,7 @@ source: "[Threads @yourstockbuddy 存股的陪跑者](https://www.threads.com/@y
 
 ## 相關筆記
 
+- [[qqqi-monthly-income-retirement-2027-01]] — QQQI 月配當退休金：500 萬月領 3.5 萬的代價，附 QQQ 對照
 - [[00406a-covered-call-monthly-dividend-tradeoff-2026-10]]：月配息 ETF 的代價，配息 ≠ 報酬
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]]：退休現金流 vs 資產累積怎麼配
 - [[taiwan-leverage-etf-73-allocation-strategy]]：正二 + 債券的資產累積策略

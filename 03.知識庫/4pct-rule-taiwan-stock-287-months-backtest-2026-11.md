@@ -52,6 +52,8 @@ category: 知識庫
 - 派哥 00631L 是正二，這篇測的是原型大盤；槓桿部位遇到 1990 那種情況會更慘，提領要靠現金／債券部位撐
 
 ## 相關筆記
+
+- [[qqqi-monthly-income-retirement-2027-01]] — QQQI 月配當退休金：500 萬月領 3.5 萬的代價，附 QQQ 對照
 - [[qingliujun-gk-dynamic-withdrawal-0050-2026-09]] — 清流君 GK 護欄法＋Vanguard 動態提領（0050 回測）
 - [[taiwan-stock-20pct-drawdown-backtest-1967-2026]] — 台股跌 20% 後買進回測
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]] — 退休預留 3 年生活費

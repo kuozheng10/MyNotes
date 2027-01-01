@@ -232,6 +232,7 @@ author: 小樂財商洞察（FB粉專，資料查核日 2026-10-20）
 
 ## 相關筆記
 
+- [[qqqi-monthly-income-retirement-2027-01]] — QQQI 月配當退休金：500 萬月領 3.5 萬的代價，附 QQQ 對照
 - [[00631l-not-suitable-long-term-prospectus]]：一樣是「去讀公開說明書看產品真正的代價」
 - [[us-stock-trading-methods-overview-2026-09]]：選擇權玩法總覽，有提到 Covered Call
 - [[caven-three-year-reserve-global-etf-retirement-2026-09]]：退休現金流 vs 資產累積怎麼配
