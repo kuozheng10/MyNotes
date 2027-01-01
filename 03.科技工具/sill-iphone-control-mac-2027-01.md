@@ -57,6 +57,12 @@ category: 科技工具
 
 所以它是**備援**，不是取代 TG。平常在家或不出遠門，不急著裝。
 
+## 派哥決定：先不裝（2027-01-02）
+
+已經改用 **Chrome 遠端桌面**（Google，免費），同樣能在外面看到 Mac、按授權視窗。TeamViewer 要錢，不用了。
+
+Sill 比較好的地方是單一視窗會調成手機大小，比較好按。哪天覺得手機上看整個桌面太小，再考慮。
+
 ## 要裝的話
 
 1. Mac 到 [getsill.app](https://getsill.app) 下載，iPhone 到 App Store 搜「Sill – Mac Streaming」
