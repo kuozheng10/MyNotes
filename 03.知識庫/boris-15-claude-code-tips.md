@@ -127,3 +127,7 @@ source: Boris Cherny (Anthropic, Claude Code 主導開發) on X
 - [[claude-hidden-combo]]
 - [[dual-agent-dev-loop]]
 - [[ai-agent-system-design-over-prompt]] — 戰略層：系統設計先於 prompt，本篇是戰術層，兩者互補不矛盾
+
+## 相關筆記
+
+- [[sill-iphone-control-mac-2027-01]] — Sill：用 iPhone 遠端操作家裡的 Mac（搭 Tailscale）

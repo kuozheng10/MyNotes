@@ -635,6 +635,7 @@ Muse 查不到即時資料時，申請官方 API 金鑰給它，讓它直接查�
 
 ## 相關筆記
 
+- [[sill-iphone-control-mac-2027-01]] — Sill：用 iPhone 遠端操作家裡的 Mac（搭 Tailscale）
 - [[meta-muse-free-ai-agent-2026-09]] — Muse 產品介紹（9 月美國上線）、費用、跨區註冊、哩程票/信用卡退額用法
 - [[chatgpt-work-launch-2026-07]] — ChatGPT Work，同系列消費級 AI Agent
 - [[block-buzz-ai-agent-team-chat-2026-10]] — 真人＋多個 AI 在同一群組分工（跟 5 個 AI 分工那段同一思路）

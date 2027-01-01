@@ -55,3 +55,7 @@ VS Code 的雲端遠端開發服務，透過 **VS Code Tunnel** 從任何瀏覽�
 ## 相關
 
 - [[codex-computer-use-mac]] — 另一個桌面 AI 控制工具
+
+## 相關筆記
+
+- [[sill-iphone-control-mac-2027-01]] — Sill：用 iPhone 遠端操作家裡的 Mac（搭 Tailscale）
