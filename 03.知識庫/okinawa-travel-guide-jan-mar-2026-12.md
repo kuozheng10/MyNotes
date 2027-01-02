@@ -81,3 +81,4 @@ PO飯糰（可看飛機起降）、黑毛和牛炭火燒肉（要很早訂）、
 - [[okinawa-motobu-ala-mahaina-condo-hotel-2026-12]] — 本部，近水族館
 - [[okinawa-nakijin-tabinoteitaku-villa-2026-10]] — 今歸仁獨棟
 - [[miyakojima-travel-guide-first-timer-2026-11]] — 宮古島攻略
+- [[fukuoka-travel-guide-2027-01]] — 福岡攻略與遊客優惠券

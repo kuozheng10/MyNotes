@@ -202,3 +202,4 @@ author: William Amy 威廉艾米 - The Dosi（FB Reel）
 - [[outer-station-multi-segment-ticket-strategy-2026-09]] — 外站多段票，含熊本
 - [[travel-hacks-trip-agoda-jcb-lounge]] — 訂房訂票省錢技巧
 - [[japan-tax-refund-new-system-4-platforms-2026-12]] — 日本退稅新制 4 大平台速查（領現金、退卡手續費）
+- [[fukuoka-travel-guide-2027-01]] — 福岡攻略與遊客優惠券

@@ -41,3 +41,4 @@ category: 知識庫
 - [[fukuoka-the-knot-tenjin-hotel-2026-10]]：福岡天神 The Knot
 - [[kawaguchiko-rakuyu-lakeview-onsen-hotel-2026-12]]：同作者推的河口湖湖景溫泉飯店
 - [[japan-tax-refund-new-system-4-platforms-2026-12]]：日本退稅新制
+- [[fukuoka-travel-guide-2027-01]] — 福岡攻略與遊客優惠券

@@ -32,3 +32,4 @@ category: 知識庫
 - [[kawaguchiko-the-garden-fuji-view-apartment-hotel-2026-10]] — 河口湖富士山景公寓式旅館
 - [[outer-station-multi-segment-ticket-strategy-2026-09]] — 同作者（喵爸喵媽）的外站四段票玩法
 - [[fukuoka-miyako-hotel-hakata-rooftop-pool-2026-12]] — 博多站直通的都酒店博多（高空溫泉泳池）
+- [[fukuoka-travel-guide-2027-01]] — 福岡攻略與遊客優惠券

@@ -63,3 +63,4 @@ source: "[FB 這就是人生（2026-12-06）](https://www.facebook.com/photo.php
 - [[travel-hacks-trip-agoda-jcb-lounge]]：訂房訂票、JCB 省錢技巧
 - [[okinawa-travel-guide-jan-mar-2026-12]] — 沖繩 1～3 月攻略（景點門票、交通、住宿區域、優惠券）
 - [[muse-taiwan-usage-notes-2026-12]] — 用 Muse 做日本購物清單工具：拍標籤對條碼、估算退稅
+- [[fukuoka-travel-guide-2027-01]] — 福岡攻略與遊客優惠券
