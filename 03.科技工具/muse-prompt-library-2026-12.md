@@ -137,6 +137,12 @@ category: 科技工具
 
 > 來源：[Threads @rain_yang1](https://www.threads.com/@rain_yang1/post/DhrVUhUEb7Q)，派哥說「記一下」。作者用 Muse 做了旅行小助理，附 5 張畫面，沒有公開提示詞。下面是照畫面重寫的，不是作者原文。
 
+**作者的畫面**（圖片來自原貼文；筆記是公開的，航班、集合資訊和飯店名已遮）
+
+| 購物 | 天氣 | 打包 | 晚餐 | 飯店 |
+|---|---|---|---|---|
+| ![購物](assets/muse-travel-assistant-2027-01/1-shopping.jpg) | ![天氣](assets/muse-travel-assistant-2027-01/2-weather.jpg) | ![打包](assets/muse-travel-assistant-2027-01/3-packing.jpg) | ![晚餐](assets/muse-travel-assistant-2027-01/4-dinner.jpg) | ![飯店](assets/muse-travel-assistant-2027-01/5-hotel.jpg) |
+
 **值得學的**
 - 五個分頁就夠：購物、天氣、打包、晚餐、飯店
 - 購物清單分「幫誰買」，還寫目標價（多少錢以下才買）；不買的劃掉，不刪掉
