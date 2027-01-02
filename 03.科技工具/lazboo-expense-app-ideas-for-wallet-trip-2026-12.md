@@ -83,3 +83,4 @@ category: 科技工具
 - [[muse-taiwan-usage-notes-2026-12]] — 裡面有用 Muse 空間做記帳本的例子
 - [[muse-prompt-library-2026-12]] — 適合交給 Muse 的小工具提示詞
 - [[japan-receipt-tracker]] — 日本旅遊收據記帳
+- [[stash-savings-app-ui-goal-progress-2027-01]] — 存錢 App UI：讓人看到目標越來越近

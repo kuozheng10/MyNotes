@@ -57,3 +57,4 @@ category: 科技工具
 - [[muse-prompt-library-2026-12]] — 旅行小助理提示詞與設計稿
 - [[claude-ui-design-5-tools-2026-12]] — 做網頁設計的工具
 - [[emil-kowalski-design-eng-skills-2026-07]] — 介面細節和動畫
+- [[stash-savings-app-ui-goal-progress-2027-01]] — 存錢 App UI：讓人看到目標越來越近
